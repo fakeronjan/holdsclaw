@@ -1986,32 +1986,48 @@ season,date,home,away,home_name,away_name,neutral,home_pts,away_pts,ot,type,sour
 2027,2026-12-08,southern-california,grambling,USC Trojans,Grambling Lady Tigers,False,120,55,2OT,REG,espn,401927109
 2027,2026-12-08,jacksonville-state,,Jacksonville State Gamecocks,Point Skyhawks,False,90,51,2OT,REG,espn,401927992
 2027,2026-12-08,toledo,,Toledo Rockets,Roosevelt Lakers,False,97,38,2OT,REG,espn,401929196
+2027,2026-12-09,kentucky,louisville,Kentucky Wildcats,Louisville Cardinals,False,66,65,2OT,REG,espn,401906086
 2027,2026-12-09,north-carolina,winthrop,North Carolina Tar Heels,Winthrop Eagles,False,88,53,2OT,REG,espn,401906099
 2027,2026-12-09,new-hampshire,brown,New Hampshire Wildcats,Brown Bears,False,70,62,2OT,REG,espn,401911666
 2027,2026-12-09,notre-dame,connecticut,Notre Dame Fighting Irish,UConn Huskies,False,74,70,2OT,REG,espn,401911744
 2027,2026-12-09,arizona,southeast-missouri-state,Arizona Wildcats,Southeast Missouri State Redhawks,False,82,50,2OT,REG,espn,401913063
+2027,2026-12-09,north-carolina-state,jacksonville,NC State Wolfpack,Jacksonville Dolphins,False,86,50,2OT,REG,espn,401913742
 2027,2026-12-09,maine,fairfield,Maine Black Bears,Fairfield Stags,True,32,62,2OT,REG,espn,401913770
 2027,2026-12-09,fairleigh-dickinson,njit,Fairleigh Dickinson Knights,NJIT Highlanders,False,46,48,2OT,REG,espn,401913794
 2027,2026-12-09,massachusetts-lowell,dartmouth,UMass Lowell River Hawks,Dartmouth Big Green,False,52,51,2OT,REG,espn,401913819
 2027,2026-12-09,duquesne,eastern-michigan,Duquesne Dukes,Eastern Michigan Eagles,False,75,69,2OT,REG,espn,401915771
+2027,2026-12-09,tulsa,southern-methodist,Tulsa Golden Hurricane,SMU Mustangs,False,74,55,2OT,REG,espn,401915968
 2027,2026-12-09,virginia,american,Virginia Cavaliers,American University Eagles,False,98,50,2OT,REG,espn,401916010
 2027,2026-12-09,virginia-tech,appalachian-state,Virginia Tech Hokies,App State Mountaineers,False,96,50,2OT,REG,espn,401916021
+2027,2026-12-09,tulane,southeastern-louisiana,Tulane Green Wave,SE Louisiana Lady Lions,False,65,49,2OT,REG,espn,401916062
 2027,2026-12-09,brigham-young,southern-utah,BYU Cougars,Southern Utah Thunderbirds,False,70,57,2OT,REG,espn,401916158
 2027,2026-12-09,yale,saint-peters,Yale Bulldogs,Saint Peter's Peacocks,False,72,56,2OT,REG,espn,401917191
 2027,2026-12-09,saint-marys-ca,san-diego-state,Saint Mary's Gaels,San Diego State Aztecs,False,59,87,2OT,REG,espn,401917746
+2027,2026-12-09,iowa,iowa-state,Iowa Hawkeyes,Iowa State Cyclones,False,65,51,2OT,REG,espn,401917936
 2027,2026-12-09,baylor,texas-southern,Baylor Bears,Texas Southern Tigers,False,115,51,2OT,REG,espn,401918471
+2027,2026-12-09,bellarmine,austin-peay,Bellarmine Knights,Austin Peay Governors,False,34,68,2OT,REG,espn,401918535
+2027,2026-12-09,mcneese-state,louisiana-lafayette,McNeese Cowgirls,Louisiana Ragin' Cajuns,False,73,76,2OT,REG,espn,401918673
+2027,2026-12-09,air-force,missouri-kansas-city,Air Force Falcons,Kansas City Roos,False,67,60,2OT,REG,espn,401918823
 2027,2026-12-09,davidson,vanderbilt,Davidson Wildcats,Vanderbilt Commodores,False,66,82,2OT,REG,espn,401918836
+2027,2026-12-09,minnesota,northern-iowa,Minnesota Golden Gophers,Northern Iowa Panthers,False,84,46,2OT,REG,espn,401918912
 2027,2026-12-09,saint-josephs,columbia,Saint Joseph's Hawks,Columbia Lions,False,60,62,2OT,REG,espn,401919328
 2027,2026-12-09,long-island-university,coppin-state,Long Island University Sharks,Coppin State Eagles,False,61,63,2OT,REG,espn,401919428
 2027,2026-12-09,boston-university,new-haven,Boston University Terriers,New Haven Chargers,False,61,53,2OT,REG,espn,401919519
 2027,2026-12-09,eastern-illinois,indiana-state,Eastern Illinois Panthers,Indiana State Sycamores,False,76,50,2OT,REG,espn,401919706
 2027,2026-12-09,southern-illinois,arkansas-little-rock,Southern Illinois Salukis,Little Rock Trojans,False,68,50,2OT,REG,espn,401920011
+2027,2026-12-09,denver,nevada,Denver Pioneers,Nevada Wolf Pack,False,64,52,2OT,REG,espn,401920273
+2027,2026-12-09,california-baptist,pepperdine,California Baptist Lancers,Pepperdine Waves,False,75,66,2OT,REG,espn,401921583
+2027,2026-12-09,utah-valley,utah-state,Utah Valley Wolverines,Utah State Aggies,False,63,53,2OT,REG,espn,401923135
+2027,2026-12-09,colorado-state,south-carolina-state,Colorado State Rams,South Carolina State Lady Bulldogs,False,74,60,2OT,REG,espn,401925984
+2027,2026-12-09,long-beach-state,idaho,Long Beach State Beach,Idaho Vandals,False,46,80,2OT,REG,espn,401926981
 2027,2026-12-09,presbyterian,,Presbyterian Blue Hose,Southern Wesleyan Warriors,False,80,40,2OT,REG,espn,401927042
 2027,2026-12-09,michigan-state,milwaukee,Michigan State Spartans,Milwaukee Panthers,False,86,28,2OT,REG,espn,401927079
 2027,2026-12-09,ohio-state,,Ohio State Buckeyes,Grand Valley State Lakers,False,93,57,2OT,REG,espn,401927084
 2027,2026-12-09,oklahoma,southern-illinois-edwardsville,Oklahoma Sooners,SIU Edwardsville Cougars,False,99,43,2OT,REG,espn,401928017
+2027,2026-12-09,green-bay,,Green Bay Phoenix,Wisconsin Stout Blue Devils,False,100,44,2OT,REG,espn,401929024
 2027,2026-12-09,indiana,northern-kentucky,Indiana Hoosiers,Northern Kentucky Norse,False,74,29,2OT,REG,espn,401929033
 2027,2026-12-09,north-carolina-greensboro,,UNC Greensboro Spartans,Virginia Lynchburg Dragons,False,80,36,2OT,REG,espn,401929117
 2027,2026-12-09,ball-state,iupui,Ball State Cardinals,IU Indianapolis Jaguars,False,78,56,2OT,REG,espn,401929144
 2027,2026-12-09,kent-state,,Kent State Golden Flashes,Hiram Terriers,False,109,39,2OT,REG,espn,401929174
+2027,2026-12-09,south-dakota-state,,South Dakota State Jackrabbits,Dakota State Trojans,False,106,41,2OT,REG,espn,401929332
 2027,2026-12-09,hofstra,,Hofstra Pride,Wilmington (DE) Wildcats,False,76,40,2OT,REG,espn,401929629

@@ -3,9 +3,9 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,albany-ny,UAlbany,ameast,AmEast,UAlbany Great Danes,399,True,America East Conference
 2027,njit,NJIT,ameast,AmEast,NJIT Highlanders,2885,True,America East Conference
 2027,new-hampshire,New Hampshire,ameast,AmEast,New Hampshire Wildcats,160,True,America East Conference
+2027,massachusetts-lowell,UMass Lowell,ameast,AmEast,UMass Lowell River Hawks,2349,True,America East Conference
 2027,vermont,Vermont,ameast,AmEast,Vermont Catamounts,261,True,America East Conference
 2027,binghamton,Binghamton,ameast,AmEast,Binghamton Bearcats,2066,True,America East Conference
-2027,massachusetts-lowell,UMass Lowell,ameast,AmEast,UMass Lowell River Hawks,2349,True,America East Conference
 2027,maryland-baltimore-county,UMBC,ameast,AmEast,UMBC Retrievers,2378,True,America East Conference
 2027,maine,Maine,ameast,AmEast,Maine Black Bears,311,True,America East Conference
 2027,rice,Rice,american,American,Rice Owls,242,True,American Conference
@@ -104,8 +104,8 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,high-point,High Point,big-south,Big South,High Point Panthers,2272,True,Big South Conference
 2027,longwood,Longwood,big-south,Big South,Longwood Lancers,2344,True,Big South Conference
 2027,winthrop,Winthrop,big-south,Big South,Winthrop Eagles,2737,True,Big South Conference
-2027,north-carolina-asheville,UNC Asheville,big-south,Big South,UNC Asheville Bulldogs,2427,True,Big South Conference
 2027,presbyterian,Presbyterian,big-south,Big South,Presbyterian Blue Hose,2506,True,Big South Conference
+2027,north-carolina-asheville,UNC Asheville,big-south,Big South,UNC Asheville Bulldogs,2427,True,Big South Conference
 2027,gardner-webb,Gardner-Webb,big-south,Big South,Gardner-Webb Runnin' Bulldogs,2241,True,Big South Conference
 2027,charleston-southern,Charleston Southern,big-south,Big South,Charleston Southern Buccaneers,2127,True,Big South Conference
 2027,nebraska,Nebraska,big-ten,Big Ten,Nebraska Cornhuskers,158,True,Big Ten Conference
@@ -121,8 +121,8 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,minnesota,Minnesota,big-ten,Big Ten,Minnesota Golden Gophers,135,True,Big Ten Conference
 2027,ucla,UCLA,big-ten,Big Ten,UCLA Bruins,26,True,Big Ten Conference
 2027,illinois,Illinois,big-ten,Big Ten,Illinois Fighting Illini,356,True,Big Ten Conference
-2027,iowa,Iowa,big-ten,Big Ten,Iowa Hawkeyes,2294,True,Big Ten Conference
 2027,michigan-state,Michigan State,big-ten,Big Ten,Michigan State Spartans,127,True,Big Ten Conference
+2027,iowa,Iowa,big-ten,Big Ten,Iowa Hawkeyes,2294,True,Big Ten Conference
 2027,southern-california,USC,big-ten,Big Ten,USC Trojans,30,True,Big Ten Conference
 2027,ohio-state,Ohio State,big-ten,Big Ten,Ohio State Buckeyes,194,True,Big Ten Conference
 2027,northwestern,Northwestern,big-ten,Big Ten,Northwestern Wildcats,77,True,Big Ten Conference
@@ -177,10 +177,10 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,pennsylvania,Pennsylvania,ivy,Ivy,Pennsylvania Quakers,219,True,Ivy League
 2027,princeton,Princeton,ivy,Ivy,Princeton Tigers,163,True,Ivy League
 2027,yale,Yale,ivy,Ivy,Yale Bulldogs,43,True,Ivy League
-2027,dartmouth,Dartmouth,ivy,Ivy,Dartmouth Big Green,159,True,Ivy League
 2027,harvard,Harvard,ivy,Ivy,Harvard Crimson,108,True,Ivy League
-2027,brown,Brown,ivy,Ivy,Brown Bears,225,True,Ivy League
+2027,dartmouth,Dartmouth,ivy,Ivy,Dartmouth Big Green,159,True,Ivy League
 2027,cornell,Cornell,ivy,Ivy,Cornell Big Red,172,True,Ivy League
+2027,brown,Brown,ivy,Ivy,Brown Bears,225,True,Ivy League
 2027,fairfield,Fairfield,maac,MAAC,Fairfield Stags,2217,True,Metro Atlantic Athletic Conference
 2027,iona,Iona,maac,MAAC,Iona Gaels,314,True,Metro Atlantic Athletic Conference
 2027,siena,Siena,maac,MAAC,Siena Saints,2561,True,Metro Atlantic Athletic Conference

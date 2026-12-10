@@ -11,3 +11,4 @@ DISRUPTED = {
     '2021': {'tag': 'COVID', 'category': 'covid',
              'note': 'The 2020-21 season started late (November 25) with shorter schedules, and the whole NCAA tournament was played in the San Antonio area'},
 }
+D1_ONLY_RECORDS_THROUGH = None

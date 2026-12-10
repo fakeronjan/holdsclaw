@@ -1987,8 +1987,12 @@ season,date,home,away,home_name,away_name,neutral,home_pts,away_pts,ot,type,sour
 2027,2026-12-08,jacksonville-state,,Jacksonville State Gamecocks,Point Skyhawks,False,90,51,2OT,REG,espn,401927992
 2027,2026-12-08,toledo,,Toledo Rockets,Roosevelt Lakers,False,97,38,2OT,REG,espn,401929196
 2027,2026-12-09,north-carolina,winthrop,North Carolina Tar Heels,Winthrop Eagles,False,88,53,2OT,REG,espn,401906099
+2027,2026-12-09,new-hampshire,brown,New Hampshire Wildcats,Brown Bears,False,70,62,2OT,REG,espn,401911666
 2027,2026-12-09,arizona,southeast-missouri-state,Arizona Wildcats,Southeast Missouri State Redhawks,False,82,50,2OT,REG,espn,401913063
 2027,2026-12-09,maine,fairfield,Maine Black Bears,Fairfield Stags,True,32,62,2OT,REG,espn,401913770
+2027,2026-12-09,massachusetts-lowell,dartmouth,UMass Lowell River Hawks,Dartmouth Big Green,False,52,51,2OT,REG,espn,401913819
+2027,2026-12-09,duquesne,eastern-michigan,Duquesne Dukes,Eastern Michigan Eagles,False,75,69,2OT,REG,espn,401915771
+2027,2026-12-09,virginia,american,Virginia Cavaliers,American University Eagles,False,98,50,2OT,REG,espn,401916010
 2027,2026-12-09,virginia-tech,appalachian-state,Virginia Tech Hokies,App State Mountaineers,False,96,50,2OT,REG,espn,401916021
 2027,2026-12-09,brigham-young,southern-utah,BYU Cougars,Southern Utah Thunderbirds,False,70,57,2OT,REG,espn,401916158
 2027,2026-12-09,yale,saint-peters,Yale Bulldogs,Saint Peter's Peacocks,False,72,56,2OT,REG,espn,401917191
@@ -1998,6 +2002,9 @@ season,date,home,away,home_name,away_name,neutral,home_pts,away_pts,ot,type,sour
 2027,2026-12-09,saint-josephs,columbia,Saint Joseph's Hawks,Columbia Lions,False,60,62,2OT,REG,espn,401919328
 2027,2026-12-09,boston-university,new-haven,Boston University Terriers,New Haven Chargers,False,61,53,2OT,REG,espn,401919519
 2027,2026-12-09,southern-illinois,arkansas-little-rock,Southern Illinois Salukis,Little Rock Trojans,False,68,50,2OT,REG,espn,401920011
+2027,2026-12-09,presbyterian,,Presbyterian Blue Hose,Southern Wesleyan Warriors,False,80,40,2OT,REG,espn,401927042
+2027,2026-12-09,michigan-state,milwaukee,Michigan State Spartans,Milwaukee Panthers,False,86,28,2OT,REG,espn,401927079
+2027,2026-12-09,ohio-state,,Ohio State Buckeyes,Grand Valley State Lakers,False,93,57,2OT,REG,espn,401927084
 2027,2026-12-09,ball-state,iupui,Ball State Cardinals,IU Indianapolis Jaguars,False,78,56,2OT,REG,espn,401929144
 2027,2026-12-09,kent-state,,Kent State Golden Flashes,Hiram Terriers,False,109,39,2OT,REG,espn,401929174
 2027,2026-12-09,hofstra,,Hofstra Pride,Wilmington (DE) Wildcats,False,76,40,2OT,REG,espn,401929629

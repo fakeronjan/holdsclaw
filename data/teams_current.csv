@@ -238,8 +238,8 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,fairleigh-dickinson,Fairleigh Dickinson,nec,NEC,Fairleigh Dickinson Knights,161,True,NEC
 2027,mercyhurst,Mercyhurst,nec,NEC,Mercyhurst Lakers,2385,True,NEC
 2027,le-moyne,Le Moyne,nec,NEC,Le Moyne Dolphins,2330,True,NEC
-2027,new-haven,New Haven,nec,NEC,New Haven Chargers,2441,True,NEC
 2027,central-connecticut-state,Central Connecticut,nec,NEC,Central Connecticut Blue Devils,2115,True,NEC
+2027,new-haven,New Haven,nec,NEC,New Haven Chargers,2441,True,NEC
 2027,long-island-university,Long Island University,nec,NEC,Long Island University Sharks,112358,True,NEC
 2027,chicago-state,Chicago State,nec,NEC,Chicago State Cougars,2130,True,NEC
 2027,wagner,Wagner,nec,NEC,Wagner Seahawks,2681,True,NEC
@@ -269,8 +269,8 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,holy-cross,Holy Cross,patriot,Patriot,Holy Cross Crusaders,107,True,Patriot League
 2027,lehigh,Lehigh,patriot,Patriot,Lehigh Mountain Hawks,2329,True,Patriot League
 2027,bucknell,Bucknell,patriot,Patriot,Bucknell Bison,2083,True,Patriot League
-2027,american,American University,patriot,Patriot,American University Eagles,44,True,Patriot League
 2027,boston-university,Boston University,patriot,Patriot,Boston University Terriers,104,True,Patriot League
+2027,american,American University,patriot,Patriot,American University Eagles,44,True,Patriot League
 2027,lafayette,Lafayette,patriot,Patriot,Lafayette Leopards,322,True,Patriot League
 2027,louisiana-state,LSU,sec,SEC,LSU Tigers,99,True,Southeastern Conference
 2027,south-carolina,South Carolina,sec,SEC,South Carolina Gamecocks,2579,True,Southeastern Conference

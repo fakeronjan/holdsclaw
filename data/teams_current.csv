@@ -68,12 +68,12 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,west-virginia,West Virginia,big-12,Big 12,West Virginia Mountaineers,277,True,Big 12 Conference
 2027,brigham-young,BYU,big-12,Big 12,BYU Cougars,252,True,Big 12 Conference
 2027,iowa-state,Iowa State,big-12,Big 12,Iowa State Cyclones,66,True,Big 12 Conference
-2027,houston,Houston,big-12,Big 12,Houston Cougars,248,True,Big 12 Conference
 2027,arizona,Arizona,big-12,Big 12,Arizona Wildcats,12,True,Big 12 Conference
 2027,texas-tech,Texas Tech,big-12,Big 12,Texas Tech Lady Raiders,2641,True,Big 12 Conference
 2027,utah,Utah,big-12,Big 12,Utah Utes,254,True,Big 12 Conference
 2027,kansas-state,Kansas State,big-12,Big 12,Kansas State Wildcats,2306,True,Big 12 Conference
 2027,central-florida,UCF,big-12,Big 12,UCF Knights,2116,True,Big 12 Conference
+2027,houston,Houston,big-12,Big 12,Houston Cougars,248,True,Big 12 Conference
 2027,oklahoma-state,Oklahoma State,big-12,Big 12,Oklahoma State Cowgirls,197,True,Big 12 Conference
 2027,kansas,Kansas,big-12,Big 12,Kansas Jayhawks,2305,True,Big 12 Conference
 2027,cincinnati,Cincinnati,big-12,Big 12,Cincinnati Bearcats,2132,True,Big 12 Conference
@@ -207,8 +207,8 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,central-michigan,Central Michigan,mac,MAC,Central Michigan Chippewas,2117,True,Mid-American Conference
 2027,eastern-michigan,Eastern Michigan,mac,MAC,Eastern Michigan Eagles,2199,True,Mid-American Conference
 2027,norfolk-state,Norfolk State,meac,MEAC,Norfolk State Spartans,2450,True,Mid-Eastern Athletic Conference
-2027,howard,Howard,meac,MEAC,Howard Bison,47,True,Mid-Eastern Athletic Conference
 2027,south-carolina-state,South Carolina State,meac,MEAC,South Carolina State Lady Bulldogs,2569,True,Mid-Eastern Athletic Conference
+2027,howard,Howard,meac,MEAC,Howard Bison,47,True,Mid-Eastern Athletic Conference
 2027,delaware-state,Delaware State,meac,MEAC,Delaware State Hornets,2169,True,Mid-Eastern Athletic Conference
 2027,coppin-state,Coppin State,meac,MEAC,Coppin State Eagles,2154,True,Mid-Eastern Athletic Conference
 2027,north-carolina-central,North Carolina Central,meac,MEAC,North Carolina Central Eagles,2428,True,Mid-Eastern Athletic Conference
@@ -299,8 +299,8 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,samford,Samford,southern,Southern,Samford Bulldogs,2535,True,Southern Conference
 2027,houston-baptist,Houston Christian,southland,Southland,Houston Christian Huskies,2277,True,Southland Conference
 2027,new-orleans,LSU New Orleans,southland,Southland,LSU New Orleans Privateers,2443,True,Southland Conference
-2027,texas-am-commerce,East Texas A&M,southland,Southland,East Texas A&M Lions,2837,True,Southland Conference
 2027,northwestern-state,Northwestern State,southland,Southland,Northwestern State Lady Demons,2466,True,Southland Conference
+2027,texas-am-commerce,East Texas A&M,southland,Southland,East Texas A&M Lions,2837,True,Southland Conference
 2027,texas-am-corpus-christi,Texas A&M-Corpus Christi,southland,Southland,Texas A&M-Corpus Christi Islanders,357,True,Southland Conference
 2027,mcneese-state,McNeese,southland,Southland,McNeese Cowgirls,2377,True,Southland Conference
 2027,southeastern-louisiana,SE Louisiana,southland,Southland,SE Louisiana Lady Lions,2545,True,Southland Conference
@@ -313,9 +313,9 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,prairie-view,Prairie View A&M,swac,SWAC,Prairie View A&M Lady Panthers,2504,True,Southwest Athletic Conference
 2027,alabama-am,Alabama A&M,swac,SWAC,Alabama A&M Bulldogs,2010,True,Southwest Athletic Conference
 2027,alcorn-state,Alcorn State,swac,SWAC,Alcorn State Lady Braves,2016,True,Southwest Athletic Conference
-2027,jackson-state,Jackson State,swac,SWAC,Jackson State Lady Tigers,2296,True,Southwest Athletic Conference
 2027,arkansas-pine-bluff,Arkansas-Pine Bluff,swac,SWAC,Arkansas-Pine Bluff Golden Lions,2029,True,Southwest Athletic Conference
 2027,alabama-state,Alabama State,swac,SWAC,Alabama State Lady Hornets,2011,True,Southwest Athletic Conference
+2027,jackson-state,Jackson State,swac,SWAC,Jackson State Lady Tigers,2296,True,Southwest Athletic Conference
 2027,grambling,Grambling,swac,SWAC,Grambling Lady Tigers,2755,True,Southwest Athletic Conference
 2027,florida-am,Florida A&M,swac,SWAC,Florida A&M Rattlers,50,True,Southwest Athletic Conference
 2027,southern,Southern,swac,SWAC,Southern Jaguars,2582,True,Southwest Athletic Conference

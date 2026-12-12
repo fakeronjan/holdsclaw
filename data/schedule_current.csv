@@ -1,9 +1,7 @@
 season,date,home,away,neutral,type,espn_id,start,note
 2027,2026-12-12,south-carolina,wofford,False,REG,401918853,2026-12-12T17:00Z,
-2027,2026-12-12,oklahoma,oklahoma-state,True,REG,401907096,2026-12-12T17:00Z,
-2027,2026-12-12,nebraska,texas-am,False,REG,401921438,2026-12-12T17:00Z,
-2027,2026-12-12,boston-university,marist,False,REG,401916103,2026-12-12T17:00Z,
 2027,2026-12-12,mississippi,south-carolina-state,False,REG,401924636,2026-12-12T18:00Z,
+2027,2026-12-12,oklahoma,oklahoma-state,True,REG,401907096,2026-12-12T17:00Z,
 2027,2026-12-12,georgia-state,furman,False,REG,401929012,2026-12-12T18:00Z,
 2027,2026-12-12,maryland-eastern-shore,NON-D1,False,REG,401919629,2026-12-12T18:00Z,
 2027,2026-12-12,georgia-southern,florida-international,False,REG,401918692,2026-12-12T18:00Z,

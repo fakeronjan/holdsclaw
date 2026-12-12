@@ -1,0 +1,56 @@
+{
+ "_note": "Fit 12/2026 (power-rankings-research/ncaa-odds-2026-12): A = probit scale by era; curve = rating-error SD by share of the regular season; committee = Plackett-Luce on Selection Sunday features. Refit by hand after a season.",
+ "A": {
+  "1994": 0.1016,
+  "2000": 0.0991,
+  "2010": 0.1015,
+  "2020": 0.1008
+ },
+ "curve": {
+  "0.0": 7.37,
+  "0.1": 5.79,
+  "0.2": 4.19,
+  "0.3": 3.19,
+  "0.4": 2.47,
+  "0.5": 1.88,
+  "0.6": 1.55,
+  "0.7": 1.42,
+  "0.8": 1.21,
+  "0.9": 1.59
+ },
+ "committee": {
+  "feats": [
+   "rating",
+   "wins",
+   "losses",
+   "top50_w",
+   "top100_w",
+   "rpi"
+  ],
+  "mu": [
+   0.003458,
+   14.384587,
+   14.384587,
+   1.223523,
+   2.944845,
+   0.49747
+  ],
+  "sd": [
+   11.605987,
+   6.548574,
+   5.721673,
+   2.870324,
+   4.920272,
+   0.074134
+  ],
+  "beta": [
+   0.821423,
+   0.247275,
+   -0.291507,
+   0.242498,
+   0.388167,
+   2.144537
+  ],
+  "k_sel": 1.5007
+ }
+}

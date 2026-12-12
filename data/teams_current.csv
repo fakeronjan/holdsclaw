@@ -113,26 +113,26 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,rutgers,Rutgers,big-ten,Big Ten,Rutgers Scarlet Knights,164,True,Big Ten Conference
 2027,indiana,Indiana,big-ten,Big Ten,Indiana Hoosiers,84,True,Big Ten Conference
 2027,oregon,Oregon,big-ten,Big Ten,Oregon Ducks,2483,True,Big Ten Conference
+2027,maryland,Maryland,big-ten,Big Ten,Maryland Terrapins,120,True,Big Ten Conference
 2027,purdue,Purdue,big-ten,Big Ten,Purdue Boilermakers,2509,True,Big Ten Conference
 2027,wisconsin,Wisconsin,big-ten,Big Ten,Wisconsin Badgers,275,True,Big Ten Conference
 2027,penn-state,Penn State,big-ten,Big Ten,Penn State Lady Lions,213,True,Big Ten Conference
 2027,michigan,Michigan,big-ten,Big Ten,Michigan Wolverines,130,True,Big Ten Conference
-2027,maryland,Maryland,big-ten,Big Ten,Maryland Terrapins,120,True,Big Ten Conference
 2027,minnesota,Minnesota,big-ten,Big Ten,Minnesota Golden Gophers,135,True,Big Ten Conference
-2027,illinois,Illinois,big-ten,Big Ten,Illinois Fighting Illini,356,True,Big Ten Conference
 2027,ucla,UCLA,big-ten,Big Ten,UCLA Bruins,26,True,Big Ten Conference
+2027,illinois,Illinois,big-ten,Big Ten,Illinois Fighting Illini,356,True,Big Ten Conference
 2027,iowa,Iowa,big-ten,Big Ten,Iowa Hawkeyes,2294,True,Big Ten Conference
 2027,michigan-state,Michigan State,big-ten,Big Ten,Michigan State Spartans,127,True,Big Ten Conference
 2027,southern-california,USC,big-ten,Big Ten,USC Trojans,30,True,Big Ten Conference
 2027,ohio-state,Ohio State,big-ten,Big Ten,Ohio State Buckeyes,194,True,Big Ten Conference
 2027,northwestern,Northwestern,big-ten,Big Ten,Northwestern Wildcats,77,True,Big Ten Conference
 2027,cal-poly,Cal Poly,big-west,Big West,Cal Poly Mustangs,13,True,Big West Conference
-2027,cal-state-bakersfield,Cal State Bakersfield,big-west,Big West,Cal State Bakersfield Roadrunners,2934,True,Big West Conference
 2027,california-riverside,UC Riverside,big-west,Big West,UC Riverside Highlanders,27,True,Big West Conference
+2027,cal-state-bakersfield,Cal State Bakersfield,big-west,Big West,Cal State Bakersfield Roadrunners,2934,True,Big West Conference
 2027,long-beach-state,Long Beach State,big-west,Big West,Long Beach State Beach,299,True,Big West Conference
 2027,california-baptist,California Baptist,big-west,Big West,California Baptist Lancers,2856,True,Big West Conference
-2027,california-irvine,UC Irvine,big-west,Big West,UC Irvine Anteaters,300,True,Big West Conference
 2027,sacramento-state,Sacramento State,big-west,Big West,Sacramento State Hornets,16,True,Big West Conference
+2027,california-irvine,UC Irvine,big-west,Big West,UC Irvine Anteaters,300,True,Big West Conference
 2027,utah-valley,Utah Valley,big-west,Big West,Utah Valley Wolverines,3084,True,Big West Conference
 2027,california-santa-barbara,UC Santa Barbara,big-west,Big West,UC Santa Barbara Gauchos,2540,True,Big West Conference
 2027,california-san-diego,UC San Diego,big-west,Big West,UC San Diego Tritons,28,True,Big West Conference
@@ -166,8 +166,8 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,milwaukee,Milwaukee,horizon,Horizon,Milwaukee Panthers,270,True,Horizon League
 2027,northern-kentucky,Northern Kentucky,horizon,Horizon,Northern Kentucky Norse,94,True,Horizon League
 2027,youngstown-state,Youngstown State,horizon,Horizon,Youngstown State Penguins,2754,True,Horizon League
-2027,ipfw,Purdue Fort Wayne,horizon,Horizon,Purdue Fort Wayne Mastodons,2870,True,Horizon League
 2027,robert-morris,Robert Morris,horizon,Horizon,Robert Morris Colonials,2523,True,Horizon League
+2027,ipfw,Purdue Fort Wayne,horizon,Horizon,Purdue Fort Wayne Mastodons,2870,True,Horizon League
 2027,wright-state,Wright State,horizon,Horizon,Wright State Raiders,2750,True,Horizon League
 2027,green-bay,Green Bay,horizon,Horizon,Green Bay Phoenix,2739,True,Horizon League
 2027,oakland,Oakland,horizon,Horizon,Oakland Golden Grizzlies,2473,True,Horizon League
@@ -241,8 +241,8 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,central-connecticut-state,Central Connecticut,nec,NEC,Central Connecticut Blue Devils,2115,True,NEC
 2027,new-haven,New Haven,nec,NEC,New Haven Chargers,2441,True,NEC
 2027,long-island-university,Long Island University,nec,NEC,Long Island University Sharks,112358,True,NEC
-2027,chicago-state,Chicago State,nec,NEC,Chicago State Cougars,2130,True,NEC
 2027,stonehill,Stonehill,nec,NEC,Stonehill Skyhawks,284,True,NEC
+2027,chicago-state,Chicago State,nec,NEC,Chicago State Cougars,2130,True,NEC
 2027,wagner,Wagner,nec,NEC,Wagner Seahawks,2681,True,NEC
 2027,western-illinois,Western Illinois,ovc,OVC,Western Illinois Leathernecks,2710,True,Ohio Valley Conference
 2027,southern-illinois-edwardsville,SIU Edwardsville,ovc,OVC,SIU Edwardsville Cougars,2565,True,Ohio Valley Conference
@@ -258,8 +258,8 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,colorado-state,Colorado State,pac-12,Pac-12,Colorado State Rams,36,True,Pac-12 Conference
 2027,oregon-state,Oregon State,pac-12,Pac-12,Oregon State Beavers,204,True,Pac-12 Conference
 2027,gonzaga,Gonzaga,pac-12,Pac-12,Gonzaga Bulldogs,2250,True,Pac-12 Conference
-2027,boise-state,Boise State,pac-12,Pac-12,Boise State Broncos,68,True,Pac-12 Conference
 2027,san-diego-state,San Diego State,pac-12,Pac-12,San Diego State Aztecs,21,True,Pac-12 Conference
+2027,boise-state,Boise State,pac-12,Pac-12,Boise State Broncos,68,True,Pac-12 Conference
 2027,washington-state,Washington State,pac-12,Pac-12,Washington State Cougars,265,True,Pac-12 Conference
 2027,utah-state,Utah State,pac-12,Pac-12,Utah State Aggies,328,True,Pac-12 Conference
 2027,army,Army,patriot,Patriot,Army Black Knights,349,True,Patriot League

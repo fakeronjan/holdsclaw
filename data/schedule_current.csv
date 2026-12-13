@@ -1,12 +1,9 @@
 season,date,home,away,neutral,type,espn_id,start,note
-2027,2026-12-13,notre-dame,bowling-green-state,False,REG,401923186,2026-12-13T17:00Z,
-2027,2026-12-13,le-moyne,kentucky,False,REG,401919918,2026-12-13T17:00Z,
-2027,2026-12-13,maryland,mount-st-marys,False,REG,401916170,2026-12-13T17:00Z,
-2027,2026-12-13,vermont,drexel,False,REG,401926004,2026-12-13T17:00Z,
-2027,2026-12-13,purdue,eastern-illinois,False,REG,401921457,2026-12-13T17:00Z,
 2027,2026-12-13,houston,louisiana-state,True,REG,401912974,2026-12-13T18:00Z,Houston Hoopfest
 2027,2026-12-13,iowa,southern,False,REG,401921429,2026-12-13T18:00Z,
+2027,2026-12-13,notre-dame,bowling-green-state,False,REG,401923186,2026-12-13T17:00Z,
 2027,2026-12-13,ohio-state,canisius,False,REG,401915600,2026-12-13T18:00Z,
+2027,2026-12-13,vermont,drexel,False,REG,401926004,2026-12-13T17:00Z,
 2027,2026-12-13,morehead-state,northern-kentucky,False,REG,401927962,2026-12-13T18:00Z,
 2027,2026-12-13,bellarmine,mercer,False,REG,401926098,2026-12-13T18:00Z,
 2027,2026-12-13,dayton,delaware-state,False,REG,401921075,2026-12-13T18:00Z,
@@ -29,7 +26,7 @@ season,date,home,away,neutral,type,espn_id,start,note
 2027,2026-12-13,georgetown,loyola-md,False,REG,401919072,2026-12-13T19:00Z,
 2027,2026-12-13,indiana,illinois-state,False,REG,401918930,2026-12-13T19:00Z,
 2027,2026-12-13,north-dakota,drake,False,REG,401918812,2026-12-13T19:00Z,
-2027,2026-12-13,troy,oral-roberts,True,REG,401918777,2026-12-13T19:00Z,San Diego Tournament
+2027,2026-12-13,oral-roberts,troy,True,REG,401918777,2026-12-13T19:00Z,San Diego Tournament
 2027,2026-12-13,james-madison,high-point,False,REG,401918681,2026-12-13T19:00Z,
 2027,2026-12-13,georgia-tech,pittsburgh,False,REG,401918262,2026-12-13T19:00Z,
 2027,2026-12-13,wake-forest,clemson,False,REG,401918259,2026-12-13T19:00Z,

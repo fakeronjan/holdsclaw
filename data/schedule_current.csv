@@ -1,10 +1,4 @@
 season,date,home,away,neutral,type,espn_id,start,note
-2027,2026-12-12,villanova,west-virginia,False,REG,401907171,2026-12-12T23:05Z,
-2027,2026-12-12,south-carolina-upstate,western-carolina,False,REG,401927100,2026-12-12T23:00Z,
-2027,2026-12-12,colorado,san-francisco,False,REG,401917751,2026-12-12T23:00Z,
-2027,2026-12-12,creighton,kansas-state,True,REG,401906992,2026-12-12T23:00Z,
-2027,2026-12-12,washington-state,arizona-state,True,REG,401903563,2026-12-12T23:30Z,
-2027,2026-12-12,brigham-young,california-baptist,False,REG,401916159,2026-12-13T00:00Z,
 2027,2026-12-13,notre-dame,bowling-green-state,False,REG,401923186,2026-12-13T17:00Z,
 2027,2026-12-13,le-moyne,kentucky,False,REG,401919918,2026-12-13T17:00Z,
 2027,2026-12-13,maryland,mount-st-marys,False,REG,401916170,2026-12-13T17:00Z,
@@ -35,6 +29,7 @@ season,date,home,away,neutral,type,espn_id,start,note
 2027,2026-12-13,georgetown,loyola-md,False,REG,401919072,2026-12-13T19:00Z,
 2027,2026-12-13,indiana,illinois-state,False,REG,401918930,2026-12-13T19:00Z,
 2027,2026-12-13,north-dakota,drake,False,REG,401918812,2026-12-13T19:00Z,
+2027,2026-12-13,troy,oral-roberts,True,REG,401918777,2026-12-13T19:00Z,San Diego Tournament
 2027,2026-12-13,james-madison,high-point,False,REG,401918681,2026-12-13T19:00Z,
 2027,2026-12-13,georgia-tech,pittsburgh,False,REG,401918262,2026-12-13T19:00Z,
 2027,2026-12-13,wake-forest,clemson,False,REG,401918259,2026-12-13T19:00Z,
@@ -69,7 +64,6 @@ season,date,home,away,neutral,type,espn_id,start,note
 2027,2026-12-13,montana-state,south-dakota-state,False,REG,401926992,2026-12-13T21:00Z,
 2027,2026-12-13,nevada-las-vegas,california-santa-barbara,True,REG,401920494,2026-12-13T21:00Z,
 2027,2026-12-13,oregon-state,oregon,False,REG,401918907,2026-12-13T21:00Z,
-2027,2026-12-13,troy,oral-roberts,True,REG,401918777,2026-12-13T21:00Z,San Diego Tournament
 2027,2026-12-13,texas-southern,tarleton-state,False,REG,401918439,2026-12-13T21:00Z,
 2027,2026-12-13,california,stanford,False,REG,401918263,2026-12-13T21:00Z,
 2027,2026-12-13,boise-state,santa-clara,False,REG,401917753,2026-12-13T21:00Z,

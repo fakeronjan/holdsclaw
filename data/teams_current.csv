@@ -81,8 +81,8 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,marquette,Marquette,big-east,Big East,Marquette Golden Eagles,269,True,Big East Conference
 2027,providence,Providence,big-east,Big East,Providence Friars,2507,True,Big East Conference
 2027,seton-hall,Seton Hall,big-east,Big East,Seton Hall Pirates,2550,True,Big East Conference
-2027,creighton,Creighton,big-east,Big East,Creighton Bluejays,156,True,Big East Conference
 2027,xavier,Xavier,big-east,Big East,Xavier Musketeers,2752,True,Big East Conference
+2027,creighton,Creighton,big-east,Big East,Creighton Bluejays,156,True,Big East Conference
 2027,georgetown,Georgetown,big-east,Big East,Georgetown Hoyas,46,True,Big East Conference
 2027,connecticut,UConn,big-east,Big East,UConn Huskies,41,True,Big East Conference
 2027,villanova,Villanova,big-east,Big East,Villanova Wildcats,222,True,Big East Conference
@@ -99,8 +99,8 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,montana,Montana,big-sky,Big Sky,Montana Lady Griz,149,True,Big Sky Conference
 2027,idaho,Idaho,big-sky,Big Sky,Idaho Vandals,70,True,Big Sky Conference
 2027,idaho-state,Idaho State,big-sky,Big Sky,Idaho State Bengals,304,True,Big Sky Conference
-2027,south-carolina-upstate,South Carolina Upstate,big-south,Big South,South Carolina Upstate Spartans,2908,True,Big South Conference
 2027,radford,Radford,big-south,Big South,Radford Highlanders,2515,True,Big South Conference
+2027,south-carolina-upstate,South Carolina Upstate,big-south,Big South,South Carolina Upstate Spartans,2908,True,Big South Conference
 2027,high-point,High Point,big-south,Big South,High Point Panthers,2272,True,Big South Conference
 2027,longwood,Longwood,big-south,Big South,Longwood Lancers,2344,True,Big South Conference
 2027,winthrop,Winthrop,big-south,Big South,Winthrop Eagles,2737,True,Big South Conference
@@ -130,9 +130,9 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,california-riverside,UC Riverside,big-west,Big West,UC Riverside Highlanders,27,True,Big West Conference
 2027,cal-state-bakersfield,Cal State Bakersfield,big-west,Big West,Cal State Bakersfield Roadrunners,2934,True,Big West Conference
 2027,long-beach-state,Long Beach State,big-west,Big West,Long Beach State Beach,299,True,Big West Conference
-2027,california-baptist,California Baptist,big-west,Big West,California Baptist Lancers,2856,True,Big West Conference
 2027,california-irvine,UC Irvine,big-west,Big West,UC Irvine Anteaters,300,True,Big West Conference
 2027,sacramento-state,Sacramento State,big-west,Big West,Sacramento State Hornets,16,True,Big West Conference
+2027,california-baptist,California Baptist,big-west,Big West,California Baptist Lancers,2856,True,Big West Conference
 2027,utah-valley,Utah Valley,big-west,Big West,Utah Valley Wolverines,3084,True,Big West Conference
 2027,california-santa-barbara,UC Santa Barbara,big-west,Big West,UC Santa Barbara Gauchos,2540,True,Big West Conference
 2027,california-san-diego,UC San Diego,big-west,Big West,UC San Diego Tritons,28,True,Big West Conference

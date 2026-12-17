@@ -19,8 +19,8 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,alabama-birmingham,UAB,american,American,UAB Blazers,5,True,American Conference
 2027,charlotte,Charlotte,american,American,Charlotte 49ers,2429,True,American Conference
 2027,texas-san-antonio,UTSA,american,American,UTSA Roadrunners,2636,True,American Conference
-2027,florida-atlantic,Florida Atlantic,american,American,Florida Atlantic Owls,2226,True,American Conference
 2027,east-carolina,East Carolina,american,American,East Carolina Pirates,151,True,American Conference
+2027,florida-atlantic,Florida Atlantic,american,American,Florida Atlantic Owls,2226,True,American Conference
 2027,st-bonaventure,St. Bonaventure,a-10,A-10,St. Bonaventure Bonnies,179,True,Atlantic 10 Conference
 2027,fordham,Fordham,a-10,A-10,Fordham Rams,2230,True,Atlantic 10 Conference
 2027,dayton,Dayton,a-10,A-10,Dayton Flyers,2168,True,Atlantic 10 Conference
@@ -251,8 +251,8 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,southeast-missouri-state,Southeast Missouri State,ovc,OVC,Southeast Missouri State Redhawks,2546,True,Ohio Valley Conference
 2027,tennessee-martin,UT Martin,ovc,OVC,UT Martin Skyhawks,2630,True,Ohio Valley Conference
 2027,lindenwood,Lindenwood,ovc,OVC,Lindenwood Lions,2815,True,Ohio Valley Conference
-2027,eastern-illinois,Eastern Illinois,ovc,OVC,Eastern Illinois Panthers,2197,True,Ohio Valley Conference
 2027,morehead-state,Morehead State,ovc,OVC,Morehead State Eagles,2413,True,Ohio Valley Conference
+2027,eastern-illinois,Eastern Illinois,ovc,OVC,Eastern Illinois Panthers,2197,True,Ohio Valley Conference
 2027,texas-state,Texas State,pac-12,Pac-12,Texas State Bobcats,326,True,Pac-12 Conference
 2027,fresno-state,Fresno State,pac-12,Pac-12,Fresno State Bulldogs,278,True,Pac-12 Conference
 2027,colorado-state,Colorado State,pac-12,Pac-12,Colorado State Rams,36,True,Pac-12 Conference

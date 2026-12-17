@@ -18,8 +18,8 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,wichita-state,Wichita State,american,American,Wichita State Shockers,2724,True,American Conference
 2027,alabama-birmingham,UAB,american,American,UAB Blazers,5,True,American Conference
 2027,texas-san-antonio,UTSA,american,American,UTSA Roadrunners,2636,True,American Conference
-2027,florida-atlantic,Florida Atlantic,american,American,Florida Atlantic Owls,2226,True,American Conference
 2027,charlotte,Charlotte,american,American,Charlotte 49ers,2429,True,American Conference
+2027,florida-atlantic,Florida Atlantic,american,American,Florida Atlantic Owls,2226,True,American Conference
 2027,east-carolina,East Carolina,american,American,East Carolina Pirates,151,True,American Conference
 2027,st-bonaventure,St. Bonaventure,a-10,A-10,St. Bonaventure Bonnies,179,True,Atlantic 10 Conference
 2027,fordham,Fordham,a-10,A-10,Fordham Rams,2230,True,Atlantic 10 Conference
@@ -71,8 +71,8 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,arizona,Arizona,big-12,Big 12,Arizona Wildcats,12,True,Big 12 Conference
 2027,kansas-state,Kansas State,big-12,Big 12,Kansas State Wildcats,2306,True,Big 12 Conference
 2027,central-florida,UCF,big-12,Big 12,UCF Knights,2116,True,Big 12 Conference
-2027,utah,Utah,big-12,Big 12,Utah Utes,254,True,Big 12 Conference
 2027,texas-tech,Texas Tech,big-12,Big 12,Texas Tech Lady Raiders,2641,True,Big 12 Conference
+2027,utah,Utah,big-12,Big 12,Utah Utes,254,True,Big 12 Conference
 2027,oklahoma-state,Oklahoma State,big-12,Big 12,Oklahoma State Cowgirls,197,True,Big 12 Conference
 2027,cincinnati,Cincinnati,big-12,Big 12,Cincinnati Bearcats,2132,True,Big 12 Conference
 2027,houston,Houston,big-12,Big 12,Houston Cougars,248,True,Big 12 Conference
@@ -273,9 +273,9 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,american,American University,patriot,Patriot,American University Eagles,44,True,Patriot League
 2027,lafayette,Lafayette,patriot,Patriot,Lafayette Leopards,322,True,Patriot League
 2027,louisiana-state,LSU,sec,SEC,LSU Tigers,99,True,Southeastern Conference
+2027,texas,Texas,sec,SEC,Texas Longhorns,251,True,Southeastern Conference
 2027,kentucky,Kentucky,sec,SEC,Kentucky Wildcats,96,True,Southeastern Conference
 2027,south-carolina,South Carolina,sec,SEC,South Carolina Gamecocks,2579,True,Southeastern Conference
-2027,texas,Texas,sec,SEC,Texas Longhorns,251,True,Southeastern Conference
 2027,arkansas,Arkansas,sec,SEC,Arkansas Razorbacks,8,True,Southeastern Conference
 2027,mississippi,Ole Miss,sec,SEC,Ole Miss Rebels,145,True,Southeastern Conference
 2027,mississippi-state,Mississippi State,sec,SEC,Mississippi State Bulldogs,344,True,Southeastern Conference
@@ -295,8 +295,8 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,east-tennessee-state,East Tennessee State,southern,Southern,East Tennessee State Buccaneers,2193,True,Southern Conference
 2027,north-carolina-greensboro,UNC Greensboro,southern,Southern,UNC Greensboro Spartans,2430,True,Southern Conference
 2027,samford,Samford,southern,Southern,Samford Bulldogs,2535,True,Southern Conference
-2027,wofford,Wofford,southern,Southern,Wofford Terriers,2747,True,Southern Conference
 2027,tennessee-tech,Tennessee Tech,southern,Southern,Tennessee Tech Golden Eagles,2635,True,Southern Conference
+2027,wofford,Wofford,southern,Southern,Wofford Terriers,2747,True,Southern Conference
 2027,houston-baptist,Houston Christian,southland,Southland,Houston Christian Huskies,2277,True,Southland Conference
 2027,new-orleans,LSU New Orleans,southland,Southland,LSU New Orleans Privateers,2443,True,Southland Conference
 2027,texas-am-commerce,East Texas A&M,southland,Southland,East Texas A&M Lions,2837,True,Southland Conference
@@ -316,8 +316,8 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,alabama-state,Alabama State,swac,SWAC,Alabama State Lady Hornets,2011,True,Southwest Athletic Conference
 2027,arkansas-pine-bluff,Arkansas-Pine Bluff,swac,SWAC,Arkansas-Pine Bluff Golden Lions,2029,True,Southwest Athletic Conference
 2027,jackson-state,Jackson State,swac,SWAC,Jackson State Lady Tigers,2296,True,Southwest Athletic Conference
-2027,florida-am,Florida A&M,swac,SWAC,Florida A&M Rattlers,50,True,Southwest Athletic Conference
 2027,grambling,Grambling,swac,SWAC,Grambling Lady Tigers,2755,True,Southwest Athletic Conference
+2027,florida-am,Florida A&M,swac,SWAC,Florida A&M Rattlers,50,True,Southwest Athletic Conference
 2027,southern,Southern,swac,SWAC,Southern Jaguars,2582,True,Southwest Athletic Conference
 2027,mississippi-valley-state,Mississippi Valley State,swac,SWAC,Mississippi Valley State Devilettes,2400,True,Southwest Athletic Conference
 2027,texas-southern,Texas Southern,swac,SWAC,Texas Southern Tigers,2640,True,Southwest Athletic Conference
@@ -329,12 +329,11 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,north-dakota,North Dakota,summit,Summit,North Dakota Fighting Hawks,155,True,Summit League
 2027,missouri-kansas-city,Kansas City,summit,Summit,Kansas City Roos,140,True,Summit League
 2027,oral-roberts,Oral Roberts,summit,Summit,Oral Roberts Golden Eagles,198,True,Summit League
+2027,appalachian-state,App State,sun-belt,Sun Belt,App State Mountaineers,2026,True,Sun Belt Conference
 2027,louisiana-tech,Louisiana Tech,sun-belt,Sun Belt,Louisiana Tech Lady Techsters,2348,True,Sun Belt Conference
-2027,marshall,Marshall,sun-belt,Sun Belt,Marshall Thundering Herd,276,True,Sun Belt Conference
 2027,southern-mississippi,Southern Miss,sun-belt,Sun Belt,Southern Miss Lady Eagles,2572,True,Sun Belt Conference
 2027,coastal-carolina,Coastal Carolina,sun-belt,Sun Belt,Coastal Carolina Chanticleers,324,True,Sun Belt Conference
 2027,james-madison,James Madison,sun-belt,Sun Belt,James Madison Dukes,256,True,Sun Belt Conference
-2027,appalachian-state,App State,sun-belt,Sun Belt,App State Mountaineers,2026,True,Sun Belt Conference
 2027,louisiana-lafayette,Louisiana,sun-belt,Sun Belt,Louisiana Ragin' Cajuns,309,True,Sun Belt Conference
 2027,old-dominion,Old Dominion,sun-belt,Sun Belt,Old Dominion Monarchs,295,True,Sun Belt Conference
 2027,troy,Troy,sun-belt,Sun Belt,Troy Trojans,2653,True,Sun Belt Conference
@@ -343,6 +342,7 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,arkansas-state,Arkansas State,sun-belt,Sun Belt,Arkansas State Red Wolves,2032,True,Sun Belt Conference
 2027,louisiana-monroe,UL Monroe,sun-belt,Sun Belt,UL Monroe Warhawks,2433,True,Sun Belt Conference
 2027,georgia-state,Georgia State,sun-belt,Sun Belt,Georgia State Panthers,2247,True,Sun Belt Conference
+2027,marshall,Marshall,sun-belt,Sun Belt,Marshall Thundering Herd,276,True,Sun Belt Conference
 2027,abilene-christian,Abilene Christian,uac,UAC,Abilene Christian Wildcats,2000,True,United Athletic Conference
 2027,eastern-kentucky,Eastern Kentucky,uac,UAC,Eastern Kentucky Colonels,2198,True,United Athletic Conference
 2027,west-georgia,West Georgia,uac,UAC,West Georgia Wolves,2698,True,United Athletic Conference

@@ -24,8 +24,8 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,st-bonaventure,St. Bonaventure,a-10,A-10,St. Bonaventure Bonnies,179,True,Atlantic 10 Conference
 2027,fordham,Fordham,a-10,A-10,Fordham Rams,2230,True,Atlantic 10 Conference
 2027,dayton,Dayton,a-10,A-10,Dayton Flyers,2168,True,Atlantic 10 Conference
-2027,george-washington,George Washington,a-10,A-10,George Washington Revolutionaries,45,True,Atlantic 10 Conference
 2027,rhode-island,Rhode Island,a-10,A-10,Rhode Island Rams,227,True,Atlantic 10 Conference
+2027,george-washington,George Washington,a-10,A-10,George Washington Revolutionaries,45,True,Atlantic 10 Conference
 2027,la-salle,La Salle,a-10,A-10,La Salle Explorers,2325,True,Atlantic 10 Conference
 2027,loyola-il,Loyola Chicago,a-10,A-10,Loyola Chicago Ramblers,2350,True,Atlantic 10 Conference
 2027,duquesne,Duquesne,a-10,A-10,Duquesne Dukes,2184,True,Atlantic 10 Conference
@@ -140,16 +140,16 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,cal-state-northridge,Cal State Northridge,big-west,Big West,Cal State Northridge Matadors,2463,True,Big West Conference
 2027,stony-brook,Stony Brook,caa,CAA,Stony Brook Seawolves,2619,True,Coastal Athletic Association
 2027,north-carolina-wilmington,UNC Wilmington,caa,CAA,UNC Wilmington Seahawks,350,True,Coastal Athletic Association
-2027,william-mary,William & Mary,caa,CAA,William & Mary Tribe,2729,True,Coastal Athletic Association
 2027,monmouth,Monmouth,caa,CAA,Monmouth Hawks,2405,True,Coastal Athletic Association
+2027,william-mary,William & Mary,caa,CAA,William & Mary Tribe,2729,True,Coastal Athletic Association
 2027,elon,Elon,caa,CAA,Elon Phoenix,2210,True,Coastal Athletic Association
 2027,college-of-charleston,Charleston,caa,CAA,Charleston Cougars,232,True,Coastal Athletic Association
 2027,hofstra,Hofstra,caa,CAA,Hofstra Pride,2275,True,Coastal Athletic Association
 2027,drexel,Drexel,caa,CAA,Drexel Dragons,2182,True,Coastal Athletic Association
 2027,north-carolina-at,North Carolina A&T,caa,CAA,North Carolina A&T Aggies,2448,True,Coastal Athletic Association
 2027,towson,Towson,caa,CAA,Towson Tigers,119,True,Coastal Athletic Association
-2027,hampton,Hampton,caa,CAA,Hampton Lady Pirates,2261,True,Coastal Athletic Association
 2027,northeastern,Northeastern,caa,CAA,Northeastern Huskies,111,True,Coastal Athletic Association
+2027,hampton,Hampton,caa,CAA,Hampton Lady Pirates,2261,True,Coastal Athletic Association
 2027,campbell,Campbell,caa,CAA,Campbell Fighting Camels,2097,True,Coastal Athletic Association
 2027,middle-tennessee,Middle Tennessee,cusa,CUSA,Middle Tennessee Blue Raiders,2393,True,Conference USA
 2027,missouri-state,Missouri State,cusa,CUSA,Missouri State Lady Bears,2623,True,Conference USA
@@ -209,10 +209,10 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,norfolk-state,Norfolk State,meac,MEAC,Norfolk State Spartans,2450,True,Mid-Eastern Athletic Conference
 2027,south-carolina-state,South Carolina State,meac,MEAC,South Carolina State Lady Bulldogs,2569,True,Mid-Eastern Athletic Conference
 2027,howard,Howard,meac,MEAC,Howard Bison,47,True,Mid-Eastern Athletic Conference
+2027,north-carolina-central,North Carolina Central,meac,MEAC,North Carolina Central Eagles,2428,True,Mid-Eastern Athletic Conference
 2027,delaware-state,Delaware State,meac,MEAC,Delaware State Hornets,2169,True,Mid-Eastern Athletic Conference
 2027,maryland-eastern-shore,Maryland Eastern Shore,meac,MEAC,Maryland Eastern Shore Hawks,2379,True,Mid-Eastern Athletic Conference
 2027,coppin-state,Coppin State,meac,MEAC,Coppin State Eagles,2154,True,Mid-Eastern Athletic Conference
-2027,north-carolina-central,North Carolina Central,meac,MEAC,North Carolina Central Eagles,2428,True,Mid-Eastern Athletic Conference
 2027,morgan-state,Morgan State,meac,MEAC,Morgan State Lady Bears,2415,True,Mid-Eastern Athletic Conference
 2027,illinois-state,Illinois State,mvc,MVC,Illinois State Redbirds,2287,True,Missouri Valley Conference
 2027,illinois-chicago,UIC,mvc,MVC,UIC Flames,82,True,Missouri Valley Conference

@@ -1,12 +1,4 @@
 season,date,home,away,neutral,type,espn_id,start,note
-2027,2026-12-18,chicago-state,eastern-washington,True,REG,401919880,2026-12-18T14:00Z,Puerto Rico Clasico
-2027,2026-12-18,syracuse,bucknell,False,REG,401919538,2026-12-18T15:00Z,
-2027,2026-12-18,maryland,maryland-baltimore-county,False,REG,401916042,2026-12-18T16:00Z,
-2027,2026-12-18,florida-international,morgan-state,False,REG,401927988,2026-12-18T16:00Z,FIU Christmas Classic
-2027,2026-12-18,pennsylvania,william-mary,False,REG,401927984,2026-12-18T16:00Z,
-2027,2026-12-18,northwestern,george-washington,False,REG,401913673,2026-12-18T17:00Z,
-2027,2026-12-18,NON-D1,tarleton-state,False,REG,401918441,2026-12-18T18:00Z,
-2027,2026-12-18,north-carolina-central,hampton,True,REG,401925628,2026-12-18T18:30Z,FIU Christmas Classic
 2027,2026-12-18,california-baptist,howard,False,REG,401921584,2026-12-18T21:00Z,
 2027,2026-12-18,tennessee,baylor,True,REG,401912962,2026-12-18T23:00Z,Bad Boy Mowers Series
 2027,2026-12-18,chattanooga,tennessee-state,False,REG,401928196,2026-12-18T23:00Z,
@@ -39,7 +31,6 @@ season,date,home,away,neutral,type,espn_id,start,note
 2027,2026-12-19,new-haven,NON-D1,False,REG,401928538,2026-12-19T18:00Z,
 2027,2026-12-19,morehead-state,NON-D1,False,REG,401927964,2026-12-19T18:00Z,
 2027,2026-12-19,dayton,purdue,False,REG,401921076,2026-12-19T18:00Z,
-2027,2026-12-19,fairleigh-dickinson,youngstown-state,False,REG,401919902,2026-12-19T18:00Z,FDU Holiday Classic
 2027,2026-12-19,le-moyne,colgate,False,REG,401919557,2026-12-19T18:00Z,
 2027,2026-12-19,boston-university,vermont,False,REG,401919520,2026-12-19T18:00Z,
 2027,2026-12-19,yale,western-kentucky,False,REG,401917193,2026-12-19T18:00Z,
@@ -93,6 +84,7 @@ season,date,home,away,neutral,type,espn_id,start,note
 2027,2026-12-19,cal-state-northridge,new-mexico-state,False,REG,401921551,2026-12-19T21:00Z,
 2027,2026-12-19,northern-arizona,grand-canyon,False,REG,401920264,2026-12-19T21:00Z,
 2027,2026-12-19,montana,south-dakota,False,REG,401918768,2026-12-19T21:00Z,
+2027,2026-12-19,fairleigh-dickinson,youngstown-state,False,REG,401919902,2026-12-19T21:30Z,FDU Holiday Classic
 2027,2026-12-19,kansas-state,iowa-state,False,REG,401922857,2026-12-19T22:00Z,
 2027,2026-12-19,cal-state-bakersfield,san-jose-state,False,REG,401921500,2026-12-19T22:00Z,
 2027,2026-12-19,oregon,montana-state,False,REG,401918908,2026-12-19T22:00Z,

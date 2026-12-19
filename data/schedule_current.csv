@@ -1,25 +1,4 @@
 season,date,home,away,neutral,type,espn_id,start,note
-2027,2026-12-18,california-baptist,howard,False,REG,401921584,2026-12-18T21:00Z,
-2027,2026-12-18,tennessee,baylor,True,REG,401912962,2026-12-18T23:00Z,Bad Boy Mowers Series
-2027,2026-12-18,chattanooga,tennessee-state,False,REG,401928196,2026-12-18T23:00Z,
-2027,2026-12-18,indiana-state,murray-state,False,REG,401922352,2026-12-18T23:00Z,
-2027,2026-12-18,rhode-island,dartmouth,False,REG,401915780,2026-12-18T23:00Z,
-2027,2026-12-18,illinois,western-illinois,False,REG,401927065,2026-12-19T00:00Z,
-2027,2026-12-18,tennessee-martin,NON-D1,False,REG,401929304,2026-12-19T00:00Z,
-2027,2026-12-18,ipfw,eastern-michigan,False,REG,401929105,2026-12-19T00:00Z,
-2027,2026-12-18,drake,evansville,False,REG,401922351,2026-12-19T00:00Z,
-2027,2026-12-18,northern-illinois,nebraska-omaha,False,REG,401918791,2026-12-19T00:00Z,
-2027,2026-12-18,sacred-heart,marist,False,REG,401916104,2026-12-19T00:00Z,
-2027,2026-12-18,north-texas,alcorn-state,False,REG,401923439,2026-12-19T00:30Z,
-2027,2026-12-18,southern-methodist,coppin-state,False,REG,401915969,2026-12-19T00:30Z,
-2027,2026-12-18,pacific,nevada,False,REG,401917759,2026-12-19T01:00Z,
-2027,2026-12-18,vanderbilt,belmont,True,REG,401918837,2026-12-19T01:30Z,Bad Boy Mowers Series
-2027,2026-12-18,southern-utah,cal-state-fullerton,False,REG,401921527,2026-12-19T01:30Z,
-2027,2026-12-18,new-mexico,california-irvine,False,REG,401920278,2026-12-19T02:00Z,
-2027,2026-12-18,pepperdine,air-force,False,REG,401920249,2026-12-19T02:00Z,
-2027,2026-12-18,seattle,portland-state,False,REG,401917758,2026-12-19T02:00Z,
-2027,2026-12-18,idaho-state,oregon-state,True,REG,401928314,2026-12-19T03:00Z,Maui Classic
-2027,2026-12-18,ball-state,san-francisco,True,REG,401917760,2026-12-19T05:30Z,Maui Classic
 2027,2026-12-19,chicago-state,cleveland-state,True,REG,401919881,2026-12-19T14:00Z,Puerto Rico Clasico
 2027,2026-12-19,florida-international,north-carolina-central,False,REG,401925629,2026-12-19T16:00Z,FIU Christmas Classic
 2027,2026-12-19,iupui,south-dakota-state,True,REG,401915894,2026-12-19T16:00Z,West Palm Beach Classic
@@ -38,7 +17,7 @@ season,date,home,away,neutral,type,espn_id,start,note
 2027,2026-12-19,tulane,stonehill,False,REG,401916064,2026-12-19T18:00Z,Tulane Holiday Tournament
 2027,2026-12-19,seton-hall,wagner,False,REG,401913033,2026-12-19T18:00Z,
 2027,2026-12-19,louisiana-lafayette,coastal-carolina,False,REG,401912076,2026-12-19T18:00Z,
-2027,2026-12-19,morgan-state,hampton,True,REG,401927941,2026-12-19T18:30Z,FIU Christmas Classic
+2027,2026-12-19,hampton,morgan-state,True,REG,401927941,2026-12-19T18:30Z,FIU Christmas Classic
 2027,2026-12-19,virginia-tech,wake-forest,False,REG,401918266,2026-12-19T19:00Z,
 2027,2026-12-19,new-hampshire,massachusetts,False,REG,401929185,2026-12-19T19:00Z,
 2027,2026-12-19,green-bay,miami-oh,False,REG,401929026,2026-12-19T19:00Z,
@@ -138,7 +117,7 @@ season,date,home,away,neutral,type,espn_id,start,note
 2027,2026-12-20,cal-state-fullerton,air-force,False,REG,401920250,2026-12-20T19:00Z,
 2027,2026-12-20,miami-fl,morgan-state,False,REG,401913733,2026-12-20T19:00Z,
 2027,2026-12-20,southern-indiana,loyola-il,False,REG,401911764,2026-12-20T19:00Z,
-2027,2026-12-20,washington-state,liberty,True,REG,401903566,2026-12-20T19:00Z,Hawk Classic
+2027,2026-12-20,liberty,washington-state,True,REG,401903566,2026-12-20T19:00Z,Hawk Classic
 2027,2026-12-20,texas-christian,cincinnati,False,REG,401922858,2026-12-20T20:00Z,
 2027,2026-12-20,illinois,wright-state,False,REG,401927066,2026-12-20T20:00Z,
 2027,2026-12-20,southern,NON-D1,False,REG,401929216,2026-12-20T20:00Z,
@@ -727,6 +706,7 @@ season,date,home,away,neutral,type,espn_id,start,note
 2027,2027-01-06,saint-louis,george-mason,False,REG,401928891,2027-01-07T01:00Z,
 2027,2027-01-06,loyola-il,duquesne,False,REG,401928890,2027-01-07T01:00Z,
 2027,2027-01-06,texas-state,boise-state,False,REG,401928247,2027-01-07T01:00Z,
+2027,2027-01-06,grand-canyon,new-mexico,False,REG,401928030,2027-01-07T01:00Z,
 2027,2027-01-06,rice,florida-atlantic,False,REG,401927527,2027-01-07T01:00Z,
 2027,2027-01-06,texas-el-paso,california-davis,False,REG,401920475,2027-01-07T01:00Z,
 2027,2027-01-06,arizona-state,iowa-state,False,REG,401922885,2027-01-07T01:30Z,
@@ -734,7 +714,6 @@ season,date,home,away,neutral,type,espn_id,start,note
 2027,2027-01-06,nevada,air-force,False,REG,401930165,2027-01-07T02:00Z,
 2027,2027-01-06,san-diego-state,utah-state,False,REG,401928544,2027-01-07T02:00Z,
 2027,2027-01-06,gonzaga,oregon-state,False,REG,401928301,2027-01-07T02:00Z,
-2027,2027-01-06,grand-canyon,new-mexico,False,REG,401928030,2027-01-07T02:00Z,
 2027,2027-01-06,san-jose-state,nevada-las-vegas,False,REG,401929248,2027-01-07T03:00Z,
 2027,2027-01-07,marist,merrimack,False,REG,401916107,2027-01-07T16:00Z,
 2027,2027-01-07,massachusetts-lowell,vermont,False,REG,401913353,2027-01-07T16:00Z,
@@ -1174,7 +1153,7 @@ season,date,home,away,neutral,type,espn_id,start,note
 2027,2027-01-15,southern-california,minnesota,False,REG,401922102,2027-01-16T03:00Z,
 2027,2027-01-15,ucla,penn-state,False,REG,401922103,2027-01-16T03:00Z,
 2027,2027-01-16,mercyhurst,fairleigh-dickinson,False,REG,401919906,,
-2027,2027-01-16,saint-marys-ca,seattle,False,REG,401917800,,
+2027,2027-01-16,western-michigan,toledo,False,REG,401909378,2027-01-16T17:00Z,
 2027,2027-01-16,buffalo,eastern-michigan,False,REG,401909375,2027-01-16T17:00Z,
 2027,2027-01-16,akron,ohio,False,REG,401909373,2027-01-16T17:00Z,
 2027,2027-01-16,kennesaw-state,new-mexico-state,False,REG,401905538,2027-01-16T17:00Z,
@@ -1195,7 +1174,6 @@ season,date,home,away,neutral,type,espn_id,start,note
 2027,2027-01-16,coastal-carolina,old-dominion,False,REG,401912119,2027-01-16T18:00Z,
 2027,2027-01-16,marshall,james-madison,False,REG,401912118,2027-01-16T18:00Z,
 2027,2027-01-16,brown,columbia,False,REG,401911671,2027-01-16T18:00Z,
-2027,2027-01-16,western-michigan,toledo,False,REG,401909378,2027-01-16T18:00Z,
 2027,2027-01-16,massachusetts,kent-state,False,REG,401909377,2027-01-16T18:00Z,
 2027,2027-01-16,miami-oh,central-michigan,False,REG,401909376,2027-01-16T18:00Z,
 2027,2027-01-16,ball-state,bowling-green-state,False,REG,401909374,2027-01-16T18:00Z,
@@ -1276,6 +1254,7 @@ season,date,home,away,neutral,type,espn_id,start,note
 2027,2027-01-16,lamar,nicholls-state,False,REG,401920100,2027-01-16T21:00Z,
 2027,2027-01-16,southern-utah,dixie-state,False,REG,401914388,2027-01-16T21:00Z,
 2027,2027-01-16,weber-state,northern-colorado,False,REG,401914387,2027-01-16T21:00Z,
+2027,2027-01-16,idaho-state,portland-state,False,REG,401914386,2027-01-16T21:00Z,
 2027,2027-01-16,idaho,montana-state,False,REG,401914385,2027-01-16T21:00Z,
 2027,2027-01-16,louisiana-tech,georgia-southern,False,REG,401912116,2027-01-16T21:00Z,
 2027,2027-01-16,san-jose-state,air-force,False,REG,401929250,2027-01-16T22:00Z,
@@ -1285,11 +1264,11 @@ season,date,home,away,neutral,type,espn_id,start,note
 2027,2027-01-16,cal-state-bakersfield,long-beach-state,False,REG,401921506,2027-01-16T22:00Z,
 2027,2027-01-16,cal-poly,utah-valley,False,REG,401921475,2027-01-16T22:00Z,
 2027,2027-01-16,prairie-view,jackson-state,False,REG,401918567,2027-01-16T22:00Z,
+2027,2027-01-16,saint-marys-ca,seattle,False,REG,401917800,2027-01-16T22:00Z,
 2027,2027-01-16,san-francisco,santa-clara,False,REG,401917799,2027-01-16T22:00Z,
 2027,2027-01-16,eastern-washington,montana,False,REG,401914384,2027-01-16T22:00Z,
 2027,2027-01-16,tennessee-tech,east-tennessee-state,False,REG,401914157,2027-01-16T22:00Z,
 2027,2027-01-16,rider,manhattan,False,REG,401915704,2027-01-16T23:00Z,
-2027,2027-01-16,idaho-state,portland-state,False,REG,401914386,2027-01-16T23:00Z,
 2027,2027-01-16,north-alabama,tarleton-state,False,REG,401905895,2027-01-16T23:00Z,
 2027,2027-01-16,saint-louis,duquesne,False,REG,401928908,2027-01-17T00:00Z,
 2027,2027-01-16,utah,kansas,False,REG,401922903,2027-01-17T00:00Z,
@@ -1427,7 +1406,6 @@ season,date,home,away,neutral,type,espn_id,start,note
 2027,2027-01-21,delaware,kennesaw-state,False,REG,401905541,2027-01-21T16:00Z,
 2027,2027-01-21,milwaukee,northern-illinois,False,REG,401919130,2027-01-21T17:00Z,
 2027,2027-01-21,california-baptist,utah-valley,False,REG,401921588,2027-01-21T19:00Z,
-2027,2027-01-21,northern-arizona,portland-state,False,REG,401914393,2027-01-21T21:00Z,
 2027,2027-01-21,morehead-state,western-illinois,False,REG,401919364,2027-01-21T22:15Z,
 2027,2027-01-21,boston-college,duke,False,REG,401918049,2027-01-21T23:00Z,
 2027,2027-01-21,maryland-eastern-shore,north-carolina-central,False,REG,401919635,2027-01-21T23:00Z,
@@ -1489,6 +1467,7 @@ season,date,home,away,neutral,type,espn_id,start,note
 2027,2027-01-21,missouri-state,western-kentucky,False,REG,401905543,2027-01-22T00:30Z,
 2027,2027-01-21,kentucky,tennessee,False,REG,401912874,2027-01-22T01:00Z,
 2027,2027-01-21,california,north-carolina,False,REG,401918336,2027-01-22T01:00Z,
+2027,2027-01-21,northern-arizona,portland-state,False,REG,401914393,2027-01-22T01:00Z,
 2027,2027-01-21,st-thomas-mn,oral-roberts,False,REG,401905769,2027-01-22T01:00Z,
 2027,2027-01-21,north-dakota-state,south-dakota-state,False,REG,401905768,2027-01-22T01:00Z,
 2027,2027-01-21,north-dakota,south-dakota,False,REG,401905767,2027-01-22T01:00Z,
@@ -1760,6 +1739,7 @@ season,date,home,away,neutral,type,espn_id,start,note
 2027,2027-01-28,north-carolina,notre-dame,False,REG,401918354,2027-01-28T23:00Z,
 2027,2027-01-28,boston-college,virginia-tech,False,REG,401918064,2027-01-28T23:00Z,
 2027,2027-01-28,new-haven,stonehill,False,REG,401919957,2027-01-28T23:00Z,
+2027,2027-01-28,sacred-heart,rider,False,REG,401919435,2027-01-28T23:00Z,
 2027,2027-01-28,western-illinois,southeast-missouri-state,False,REG,401919370,2027-01-28T23:00Z,
 2027,2027-01-28,lindenwood,morehead-state,False,REG,401919369,2027-01-28T23:00Z,
 2027,2027-01-28,syracuse,miami-fl,False,REG,401918352,2027-01-28T23:00Z,
@@ -1794,7 +1774,6 @@ season,date,home,away,neutral,type,espn_id,start,note
 2027,2027-01-28,wagner,fairleigh-dickinson,False,REG,401919908,2027-01-29T00:00Z,
 2027,2027-01-28,chicago-state,le-moyne,False,REG,401919889,2027-01-29T00:00Z,
 2027,2027-01-28,long-island-university,central-connecticut-state,False,REG,401919864,2027-01-29T00:00Z,
-2027,2027-01-28,sacred-heart,rider,False,REG,401919435,2027-01-29T00:00Z,
 2027,2027-01-28,northern-illinois,youngstown-state,False,REG,401919146,2027-01-29T00:00Z,
 2027,2027-01-28,bethune-cookman,alabama-am,False,REG,401918598,2027-01-29T00:00Z,
 2027,2027-01-28,southern,jackson-state,False,REG,401918570,2027-01-29T00:00Z,

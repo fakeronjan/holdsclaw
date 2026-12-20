@@ -1,68 +1,10 @@
 season,date,home,away,neutral,type,espn_id,start,note
-2027,2026-12-19,virginia-tech,wake-forest,False,REG,401918266,2026-12-19T19:00Z,
-2027,2026-12-19,new-hampshire,massachusetts,False,REG,401929185,2026-12-19T19:00Z,
-2027,2026-12-19,green-bay,miami-oh,False,REG,401929026,2026-12-19T19:00Z,
-2027,2026-12-19,texas-el-paso,california-santa-barbara,False,REG,401928090,2026-12-19T19:00Z,
-2027,2026-12-19,western-carolina,kennesaw-state,False,REG,401928001,2026-12-19T19:00Z,
-2027,2026-12-19,north-carolina-at,NON-D1,False,REG,401927970,2026-12-19T19:00Z,
-2027,2026-12-19,michigan-state,gonzaga,True,REG,401927080,2026-12-19T19:00Z,Acrisure Classic
-2027,2026-12-19,north-carolina-asheville,NON-D1,False,REG,401927059,2026-12-19T19:00Z,
-2027,2026-12-19,florida-atlantic,north-florida,False,REG,401926038,2026-12-19T19:00Z,
-2027,2026-12-19,utah-valley,NON-D1,False,REG,401923137,2026-12-19T19:00Z,
-2027,2026-12-19,incarnate-word,nicholls-state,False,REG,401922662,2026-12-19T19:00Z,
-2027,2026-12-19,california-san-diego,la-salle,True,REG,401921152,2026-12-19T19:00Z,FDU Holiday Classic
-2027,2026-12-19,houston-baptist,new-orleans,False,REG,401920216,2026-12-19T19:00Z,
-2027,2026-12-19,northwestern-state,mcneese-state,False,REG,401920174,2026-12-19T19:00Z,
-2027,2026-12-19,long-island-university,lehigh,False,REG,401919932,2026-12-19T19:00Z,
-2027,2026-12-19,texas-southern,oral-roberts,False,REG,401918778,2026-12-19T19:00Z,
-2027,2026-12-19,utah-state,san-diego,False,REG,401917761,2026-12-19T19:00Z,
-2027,2026-12-19,quinnipiac,iona,False,REG,401915674,2026-12-19T19:00Z,
-2027,2026-12-19,rider,canisius,False,REG,401915602,2026-12-19T19:00Z,
-2027,2026-12-19,west-florida,west-georgia,False,REG,401913908,2026-12-19T19:00Z,
-2027,2026-12-19,queens-nc,north-alabama,False,REG,401913893,2026-12-19T19:00Z,
-2027,2026-12-19,georgia-state,troy,False,REG,401912195,2026-12-19T19:00Z,
-2027,2026-12-19,old-dominion,southern-mississippi,False,REG,401912080,2026-12-19T19:00Z,
-2027,2026-12-19,appalachian-state,louisiana-tech,False,REG,401912078,2026-12-19T19:00Z,
-2027,2026-12-19,georgia-southern,arkansas-state,False,REG,401912075,2026-12-19T19:00Z,
-2027,2026-12-19,albany-ny,st-bonaventure,False,REG,401911774,2026-12-19T19:00Z,
-2027,2026-12-19,radford,NON-D1,False,REG,401911515,2026-12-19T19:00Z,
-2027,2026-12-19,mercer,winthrop,False,REG,401909679,2026-12-19T19:00Z,
-2027,2026-12-19,lipscomb,eastern-kentucky,False,REG,401916077,2026-12-19T19:30Z,
-2027,2026-12-19,arkansas,missouri-state,False,REG,401928021,2026-12-19T20:00Z,
-2027,2026-12-19,colorado-state,northern-colorado,False,REG,401926998,2026-12-19T20:00Z,
-2027,2026-12-19,texas-arlington,florida-gulf-coast,False,REG,401923337,2026-12-19T20:00Z,
-2027,2026-12-19,texas-pan-american,stephen-f-austin,False,REG,401922846,2026-12-19T20:00Z,
-2027,2026-12-19,dixie-state,cal-poly,False,REG,401921469,2026-12-19T20:00Z,
-2027,2026-12-19,alabama-birmingham,jackson-state,False,REG,401918561,2026-12-19T20:00Z,
-2027,2026-12-19,south-alabama,marshall,False,REG,401912079,2026-12-19T20:00Z,
-2027,2026-12-19,louisiana-monroe,james-madison,False,REG,401912077,2026-12-19T20:00Z,
-2027,2026-12-19,texas-state,arkansas-pine-bluff,True,REG,401928570,2026-12-19T20:30Z,Tulane Holiday Tournament
-2027,2026-12-19,texas-am-commerce,southeastern-louisiana,False,REG,401920320,2026-12-19T20:30Z,
-2027,2026-12-19,pennsylvania,binghamton,False,REG,401925998,2026-12-19T21:00Z,
-2027,2026-12-19,florida-am,south-carolina-state,False,REG,401925985,2026-12-19T21:00Z,
-2027,2026-12-19,arizona,brigham-young,False,REG,401922856,2026-12-19T21:00Z,
-2027,2026-12-19,cal-state-northridge,new-mexico-state,False,REG,401921551,2026-12-19T21:00Z,
-2027,2026-12-19,northern-arizona,grand-canyon,False,REG,401920264,2026-12-19T21:00Z,
-2027,2026-12-19,montana,south-dakota,False,REG,401918768,2026-12-19T21:00Z,
-2027,2026-12-19,fairleigh-dickinson,youngstown-state,False,REG,401919902,2026-12-19T21:30Z,FDU Holiday Classic
-2027,2026-12-19,kansas-state,iowa-state,False,REG,401922857,2026-12-19T22:00Z,
-2027,2026-12-19,cal-state-bakersfield,san-jose-state,False,REG,401921500,2026-12-19T22:00Z,
-2027,2026-12-19,oregon,montana-state,False,REG,401918908,2026-12-19T22:00Z,
-2027,2026-12-19,portland,wyoming,False,REG,401917762,2026-12-19T22:00Z,
-2027,2026-12-19,duke,texas,True,REG,401915935,2026-12-19T23:00Z,Players Era Showcase
-2027,2026-12-19,merrimack,siena,False,REG,401919459,2026-12-19T23:00Z,
-2027,2026-12-19,manhattan,fairfield,False,REG,401915646,2026-12-19T23:00Z,
-2027,2026-12-19,idaho-state,san-francisco,True,REG,401917763,2026-12-20T00:30Z,Maui Classic
-2027,2026-12-19,weber-state,NON-D1,False,REG,401927021,2026-12-20T01:00Z,
-2027,2026-12-19,ucla,south-carolina,True,REG,401915936,2026-12-20T01:30Z,Players Era Showcase
-2027,2026-12-19,ball-state,oregon-state,True,REG,401928315,2026-12-20T03:00Z,Maui Classic
-2027,2026-12-19,notre-dame,southern-california,True,REG,401915937,2026-12-20T04:00Z,Players Era Showcase
 2027,2026-12-20,eastern-washington,cleveland-state,True,REG,401926956,2026-12-20T14:00Z,Puerto Rico Clasico
 2027,2026-12-20,minnesota,grambling,False,REG,401918914,2026-12-20T16:00Z,
 2027,2026-12-20,robert-morris,mercyhurst,False,REG,401919946,2026-12-20T16:00Z,
 2027,2026-12-20,north-dakota-state,saint-louis,True,REG,401915895,2026-12-20T16:00Z,West Palm Beach Classic
 2027,2026-12-20,bethune-cookman,towson,True,REG,401918590,2026-12-20T16:30Z,Holiday Hoops
-2027,2026-12-20,stonehill,NON-D1,True,REG,401929639,2026-12-20T17:00Z,Tulane Holiday Tournament - Consolation
+2027,2026-12-20,arkansas-pine-bluff,stonehill,True,REG,401929639,2026-12-20T17:00Z,Tulane Holiday Tournament - Consolation
 2027,2026-12-20,akron,NON-D1,False,REG,401929142,2026-12-20T17:00Z,
 2027,2026-12-20,southern-illinois-edwardsville,north-florida,True,REG,401927051,2026-12-20T17:00Z,
 2027,2026-12-20,saint-josephs,holy-cross,False,REG,401920146,2026-12-20T17:00Z,Hawk Classic
@@ -89,6 +31,7 @@ season,date,home,away,neutral,type,espn_id,start,note
 2027,2026-12-20,alabama,chattanooga,False,REG,401913001,2026-12-20T18:00Z,
 2027,2026-12-20,mississippi,temple,True,REG,401915896,2026-12-20T18:15Z,West Palm Beach Classic
 2027,2026-12-20,central-florida,west-virginia,False,REG,401922861,2026-12-20T19:00Z,
+2027,2026-12-20,california-san-diego,youngstown-state,True,REG,401929633,2026-12-20T19:00Z,FDU Holiday Classic - Consolation
 2027,2026-12-20,eastern-michigan,NON-D1,False,REG,401929169,2026-12-20T19:00Z,
 2027,2026-12-20,jacksonville-state,presbyterian,False,REG,401927044,2026-12-20T19:00Z,
 2027,2026-12-20,florida-atlantic,kent-state,False,REG,401926039,2026-12-20T19:00Z,
@@ -100,7 +43,7 @@ season,date,home,away,neutral,type,espn_id,start,note
 2027,2026-12-20,miami-fl,morgan-state,False,REG,401913733,2026-12-20T19:00Z,
 2027,2026-12-20,southern-indiana,loyola-il,False,REG,401911764,2026-12-20T19:00Z,
 2027,2026-12-20,liberty,washington-state,True,REG,401903566,2026-12-20T19:00Z,Hawk Classic
-2027,2026-12-20,tulane,NON-D1,False,REG,401929640,2026-12-20T19:30Z,Tulane Holiday Tournament - Championship
+2027,2026-12-20,tulane,texas-state,False,REG,401929640,2026-12-20T19:30Z,Tulane Holiday Tournament - Championship
 2027,2026-12-20,texas-christian,cincinnati,False,REG,401922858,2026-12-20T20:00Z,
 2027,2026-12-20,illinois,wright-state,False,REG,401927066,2026-12-20T20:00Z,
 2027,2026-12-20,southern,NON-D1,False,REG,401929216,2026-12-20T20:00Z,
@@ -115,7 +58,7 @@ season,date,home,away,neutral,type,espn_id,start,note
 2027,2026-12-20,northern-iowa,evansville,False,REG,401922354,2026-12-20T20:00Z,
 2027,2026-12-20,murray-state,bradley,False,REG,401922353,2026-12-20T20:00Z,
 2027,2026-12-20,rice,prairie-view,False,REG,401913841,2026-12-20T20:00Z,
-2027,2026-12-20,virginia,kentucky,True,REG,401916012,2026-12-20T20:30Z,Sprouts Farmers Market ESPNW Invitational
+2027,2026-12-20,kentucky,virginia,True,REG,401916012,2026-12-20T20:30Z,Sprouts Farmers Market ESPNW Invitational
 2027,2026-12-20,san-diego-state,iupui,True,REG,401915897,2026-12-20T20:30Z,West Palm Beach Classic
 2027,2026-12-20,boise-state,california-riverside,False,REG,401928246,2026-12-20T21:00Z,
 2027,2026-12-20,pepperdine,hawaii,False,REG,401923192,2026-12-20T21:00Z,
@@ -123,6 +66,7 @@ season,date,home,away,neutral,type,espn_id,start,note
 2027,2026-12-20,nevada-las-vegas,NON-D1,False,REG,401920495,2026-12-20T21:00Z,
 2027,2026-12-20,loyola-marymount,howard,False,REG,401917764,2026-12-20T21:00Z,
 2027,2026-12-20,southern-methodist,texas-san-antonio,False,REG,401915970,2026-12-20T21:00Z,
+2027,2026-12-20,fairleigh-dickinson,la-salle,True,REG,401929634,2026-12-20T21:30Z,FDU Holiday Classic - Championship
 2027,2026-12-20,texas,ucla,True,REG,401915938,2026-12-20T22:00Z,Players Era Showcase
 2027,2026-12-20,washington,portland-state,False,REG,401927005,2026-12-20T22:00Z,
 2027,2026-12-20,fresno-state,texas-am-corpus-christi,False,REG,401920445,2026-12-20T22:00Z,

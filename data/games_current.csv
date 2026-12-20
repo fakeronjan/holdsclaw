@@ -2443,3 +2443,37 @@ season,date,home,away,home_name,away_name,neutral,home_pts,away_pts,ot,type,sour
 2027,2026-12-19,green-bay,miami-oh,Green Bay Phoenix,Miami (OH) RedHawks,False,85,59,2OT,REG,espn,401929026,2026-12-19T19:00Z,
 2027,2026-12-19,western-michigan,oakland,Western Michigan Broncos,Oakland Golden Grizzlies,False,69,53,2OT,REG,espn,401929098,2026-12-19T18:00Z,
 2027,2026-12-19,new-hampshire,massachusetts,New Hampshire Wildcats,Massachusetts Minutewomen,False,53,59,2OT,REG,espn,401929185,2026-12-19T19:00Z,
+2027,2026-12-20,florida,charleston-southern,Florida Gators,Charleston Southern Buccaneers,False,98,47,2OT,REG,espn,401906900,2026-12-20T17:00Z,
+2027,2026-12-20,penn-state,fordham,Penn State Lady Lions,Fordham Rams,False,68,66,2OT,REG,espn,401911752,2026-12-20T17:00Z,
+2027,2026-12-20,louisiana-state,connecticut,LSU Tigers,UConn Huskies,True,83,73,2OT,REG,espn,401911786,2026-12-20T18:00Z,Sprouts Farmers Market ESPNW Invitational
+2027,2026-12-20,alabama,chattanooga,Alabama Crimson Tide,Chattanooga Mocs,False,70,71,2OT,REG,espn,401913001,2026-12-20T18:00Z,
+2027,2026-12-20,college-of-charleston,richmond,Charleston Cougars,Richmond Spiders,False,52,63,2OT,REG,espn,401913703,2026-12-20T17:00Z,
+2027,2026-12-20,indiana,florida-state,Indiana Hoosiers,Florida State Seminoles,False,80,52,2OT,REG,espn,401913713,2026-12-20T18:00Z,
+2027,2026-12-20,miami-fl,morgan-state,Miami Hurricanes,Morgan State Lady Bears,False,100,45,2OT,REG,espn,401913733,2026-12-20T19:00Z,
+2027,2026-12-20,north-carolina-state,navy,NC State Wolfpack,Navy Midshipmen,False,96,57,2OT,REG,espn,401913743,2026-12-20T17:00Z,
+2027,2026-12-20,pittsburgh,duquesne,Pittsburgh Panthers,Duquesne Dukes,False,86,50,2OT,REG,espn,401913753,2026-12-20T17:00Z,
+2027,2026-12-20,sam-houston-state,wichita-state,Sam Houston Bearkats,Wichita State Shockers,False,63,43,2OT,REG,espn,401913883,2026-12-20T18:00Z,
+2027,2026-12-20,harvard,california-davis,Harvard Crimson,UC Davis Aggies,False,59,49,2OT,REG,espn,401913925,2026-12-20T17:00Z,
+2027,2026-12-20,monmouth,cornell,Monmouth Hawks,Cornell Big Red,False,73,54,2OT,REG,espn,401914498,2026-12-20T18:00Z,
+2027,2026-12-20,rhode-island,central-connecticut-state,Rhode Island Rams,Central Connecticut Blue Devils,False,101,42,2OT,REG,espn,401915781,2026-12-20T18:00Z,
+2027,2026-12-20,saint-louis,north-dakota-state,Saint Louis Billikens,North Dakota State Bison,True,65,74,2OT,REG,espn,401915895,2026-12-20T16:00Z,West Palm Beach Classic
+2027,2026-12-20,mississippi,temple,Ole Miss Rebels,Temple Owls,True,69,59,2OT,REG,espn,401915896,2026-12-20T18:15Z,West Palm Beach Classic
+2027,2026-12-20,bethune-cookman,towson,Bethune-Cookman Wildcats,Towson Tigers,True,58,73,2OT,REG,espn,401918590,2026-12-20T16:30Z,Holiday Hoops
+2027,2026-12-20,wisconsin,nebraska-omaha,Wisconsin Badgers,Omaha Mavericks,False,102,38,2OT,REG,espn,401918792,2026-12-20T17:00Z,
+2027,2026-12-20,davidson,mississippi-state,Davidson Wildcats,Mississippi State Bulldogs,False,60,72,2OT,REG,espn,401918863,2026-12-20T18:00Z,
+2027,2026-12-20,minnesota,grambling,Minnesota Golden Gophers,Grambling Lady Tigers,False,122,52,2OT,REG,espn,401918914,2026-12-20T16:00Z,
+2027,2026-12-20,george-mason,maryland-eastern-shore,George Mason Patriots,Maryland Eastern Shore Hawks,False,62,37,2OT,REG,espn,401919631,2026-12-20T18:00Z,
+2027,2026-12-20,robert-morris,mercyhurst,Robert Morris Colonials,Mercyhurst Lakers,False,58,52,2OT,REG,espn,401919946,2026-12-20T16:00Z,
+2027,2026-12-20,saint-josephs,holy-cross,Saint Joseph's Hawks,Holy Cross Crusaders,False,62,50,2OT,REG,espn,401920146,2026-12-20T17:00Z,Hawk Classic
+2027,2026-12-20,illinois-state,valparaiso,Illinois State Redbirds,Valparaiso Beacons,False,81,71,2OT,REG,espn,401922357,2026-12-20T18:00Z,
+2027,2026-12-20,central-florida,west-virginia,UCF Knights,West Virginia Mountaineers,False,68,79,2OT,REG,espn,401922861,2026-12-20T19:00Z,
+2027,2026-12-20,providence,villanova,Providence Friars,Villanova Wildcats,False,50,62,2OT,REG,espn,401923020,2026-12-20T18:00Z,
+2027,2026-12-20,loyola-md,william-mary,Loyola Maryland Greyhounds,William & Mary Tribe,False,33,64,2OT,REG,espn,401926019,2026-12-20T18:00Z,
+2027,2026-12-20,eastern-washington,cleveland-state,Eastern Washington Eagles,Cleveland State Vikings,True,54,39,2OT,REG,espn,401926956,2026-12-20T14:00Z,Puerto Rico Clasico
+2027,2026-12-20,north-florida,southern-illinois-edwardsville,North Florida Ospreys,SIU Edwardsville Cougars,True,55,74,2OT,REG,espn,401927051,2026-12-20T17:00Z,
+2027,2026-12-20,elon,north-carolina-greensboro,Elon Phoenix,UNC Greensboro Spartans,False,71,76,2OT,REG,espn,401927928,2026-12-20T18:00Z,
+2027,2026-12-20,lindenwood,central-michigan,Lindenwood Lions,Central Michigan Chippewas,False,62,35,2OT,REG,espn,401927954,2026-12-20T18:00Z,
+2027,2026-12-20,samford,tennessee-martin,Samford Bulldogs,UT Martin Skyhawks,False,102,48,2OT,REG,espn,401928206,2026-12-20T18:00Z,
+2027,2026-12-20,akron,,Akron Zips,Lake Erie Storm,False,86,67,2OT,REG,espn,401929142,2026-12-20T17:00Z,
+2027,2026-12-20,youngstown-state,california-san-diego,Youngstown State Penguins,UC San Diego Tritons,True,76,62,2OT,REG,espn,401929633,2026-12-20T19:00Z,FDU Holiday Classic - Consolation
+2027,2026-12-20,stonehill,arkansas-pine-bluff,Stonehill Skyhawks,Arkansas-Pine Bluff Golden Lions,True,59,79,2OT,REG,espn,401929639,2026-12-20T17:00Z,Tulane Holiday Tournament - Consolation

@@ -2524,3 +2524,42 @@ season,date,home,away,home_name,away_name,neutral,home_pts,away_pts,ot,type,sour
 2027,2026-12-20,fairleigh-dickinson,la-salle,Fairleigh Dickinson Knights,La Salle Explorers,True,38,52,2OT,REG,espn,401929634,2026-12-20T21:30Z,FDU Holiday Classic - Championship
 2027,2026-12-20,stonehill,arkansas-pine-bluff,Stonehill Skyhawks,Arkansas-Pine Bluff Golden Lions,True,59,79,2OT,REG,espn,401929639,2026-12-20T17:00Z,Tulane Holiday Tournament - Consolation
 2027,2026-12-20,tulane,texas-state,Tulane Green Wave,Texas State Bobcats,False,61,65,2OT,REG,espn,401929640,2026-12-20T19:30Z,Tulane Holiday Tournament - Championship
+2027,2026-12-21,north-carolina,norfolk-state,North Carolina Tar Heels,Norfolk State Spartans,False,91,39,2OT,REG,espn,401906100,2026-12-21T21:00Z,
+2027,2026-12-21,east-carolina,winthrop,East Carolina Pirates,Winthrop Eagles,False,74,59,2OT,REG,espn,401909680,2026-12-21T18:00Z,
+2027,2026-12-21,virginia-tech,radford,Virginia Tech Hokies,Radford Highlanders,False,89,46,2OT,REG,espn,401911516,2026-12-21T17:00Z,
+2027,2026-12-21,st-bonaventure,le-moyne,St. Bonaventure Bonnies,Le Moyne Dolphins,False,63,55,2OT,REG,espn,401911775,2026-12-21T18:00Z,
+2027,2026-12-21,tennessee,morehead-state,Tennessee Lady Volunteers,Morehead State Eagles,False,127,55,2OT,REG,espn,401912963,2026-12-21T19:00Z,
+2027,2026-12-21,georgia,alabama-state,Georgia Lady Bulldogs,Alabama State Lady Hornets,False,54,28,2OT,REG,espn,401912986,2026-12-21T19:00Z,
+2027,2026-12-21,alabama,coastal-carolina,Alabama Crimson Tide,Coastal Carolina Chanticleers,False,89,52,2OT,REG,espn,401913002,2026-12-21T20:00Z,
+2027,2026-12-21,george-washington,maine,George Washington Revolutionaries,Maine Black Bears,False,74,54,2OT,REG,espn,401913674,2026-12-21T18:00Z,
+2027,2026-12-21,georgia-tech,west-georgia,Georgia Tech Yellow Jackets,West Georgia Wolves,False,75,60,2OT,REG,espn,401913722,2026-12-21T18:00Z,
+2027,2026-12-21,massachusetts,albany-ny,Massachusetts Minutewomen,UAlbany Great Danes,False,72,64,2OT,REG,espn,401913809,2026-12-21T18:30Z,
+2027,2026-12-21,mount-st-marys,canisius,Mount St. Mary's Mountaineers,Canisius Golden Griffins,False,49,62,2OT,REG,espn,401915603,2026-12-21T18:00Z,
+2027,2026-12-21,virginia-commonwealth,southern-mississippi,VCU Rams,Southern Miss Lady Eagles,False,63,58,2OT,REG,espn,401915790,2026-12-21T18:00Z,
+2027,2026-12-21,north-dakota-state,temple,North Dakota State Bison,Temple Owls,True,63,67,2OT,REG,espn,401915898,2026-12-21T16:00Z,West Palm Beach Classic
+2027,2026-12-21,saint-louis,san-diego-state,Saint Louis Billikens,San Diego State Aztecs,True,59,71,2OT,REG,espn,401915900,2026-12-21T20:30Z,West Palm Beach Classic
+2027,2026-12-21,maryland-baltimore-county,american,UMBC Retrievers,American University Eagles,False,66,57,2OT,REG,espn,401916043,2026-12-21T17:00Z,
+2027,2026-12-21,rider,niagara,Rider Broncs,Niagara Purple Eagles,False,76,46,2OT,REG,espn,401916200,2026-12-21T21:00Z,
+2027,2026-12-21,siena,quinnipiac,Siena Saints,Quinnipiac Bobcats,False,61,88,2OT,REG,espn,401916217,2026-12-21T16:00Z,
+2027,2026-12-21,new-mexico,portland,New Mexico Lobos,Portland Pilots,False,83,96,2OT,REG,espn,401917766,2026-12-21T19:00Z,
+2027,2026-12-21,santa-clara,montana-state,Santa Clara Broncos,Montana State Bobcats,False,49,71,2OT,REG,espn,401917767,2026-12-21T21:00Z,
+2027,2026-12-21,san-diego,san-jose-state,San Diego Toreros,San José State Spartans,False,66,65,2OT,REG,espn,401917768,2026-12-21T21:00Z,
+2027,2026-12-21,central-arkansas,southeast-missouri-state,Central Arkansas Sugar Bears,Southeast Missouri State Redhawks,False,68,52,2OT,REG,espn,401918525,2026-12-21T19:00Z,
+2027,2026-12-21,abilene-christian,florida-gulf-coast,Abilene Christian Wildcats,Florida Gulf Coast Eagles,False,79,62,2OT,REG,espn,401918549,2026-12-21T18:00Z,
+2027,2026-12-21,bethune-cookman,longwood,Bethune-Cookman Wildcats,Longwood Lancers,True,65,59,3OT,REG,espn,401918591,2026-12-21T19:00Z,Holiday Hoops
+2027,2026-12-21,oklahoma,louisiana-monroe,Oklahoma Sooners,UL Monroe Warhawks,False,96,49,2OT,REG,espn,401918653,2026-12-21T19:00Z,
+2027,2026-12-21,vanderbilt,tennessee-state,Vanderbilt Commodores,Tennessee State Lady Tigers,False,117,51,2OT,REG,espn,401918838,2026-12-21T18:00Z,
+2027,2026-12-21,sacred-heart,saint-peters,Sacred Heart Pioneers,Saint Peter's Peacocks,False,47,40,2OT,REG,espn,401919443,2026-12-21T16:30Z,
+2027,2026-12-21,bucknell,delaware,Bucknell Bison,Delaware Blue Hens,False,46,55,2OT,REG,espn,401919539,2026-12-21T19:00Z,
+2027,2026-12-21,arizona-state,utah,Arizona State Sun Devils,Utah Utes,False,63,56,2OT,REG,espn,401922863,2026-12-21T20:00Z,
+2027,2026-12-21,tulsa,auburn,Tulsa Golden Hurricane,Auburn Tigers,True,87,63,2OT,REG,espn,401923741,2026-12-21T21:00Z,Cherokee Invitational
+2027,2026-12-21,,binghamton,Saint Francis Red Wolves,Binghamton Bearcats,False,19,90,2OT,REG,espn,401925999,2026-12-21T16:00Z,
+2027,2026-12-21,dixie-state,,Utah Tech Trailblazers,La Sierra Golden Eagles,False,107,46,2OT,REG,espn,401927016,2026-12-21T20:00Z,
+2027,2026-12-21,michigan,detroit-mercy,Michigan Wolverines,Detroit Mercy Titans,False,81,44,2OT,REG,espn,401927074,2026-12-21T17:00Z,
+2027,2026-12-21,stetson,towson,Stetson Hatters,Towson Tigers,False,61,69,2OT,REG,espn,401927092,2026-12-21T16:30Z,Holiday Hoops
+2027,2026-12-21,drexel,buffalo,Drexel Dragons,Buffalo Bulls,False,63,42,2OT,REG,espn,401927924,2026-12-21T18:00Z,
+2027,2026-12-21,western-carolina,,Western Carolina Catamounts,Columbia (SC) Koalas,False,86,37,2OT,REG,espn,401929158,2026-12-21T17:00Z,
+2027,2026-12-21,mississippi,south-dakota-state,Ole Miss Rebels,South Dakota State Jackrabbits,True,61,69,2OT,REG,espn,401929335,2026-12-21T18:15Z,West Palm Beach Classic
+2027,2026-12-21,hofstra,delaware-state,Hofstra Pride,Delaware State Hornets,False,79,52,2OT,REG,espn,401929630,2026-12-21T16:00Z,
+2027,2026-12-21,holy-cross,washington-state,Holy Cross Crusaders,Washington State Cougars,True,43,44,2OT,REG,espn,401930117,2026-12-21T16:00Z,Hawk Classic - Consolation
+2027,2026-12-21,saint-josephs,liberty,Saint Joseph's Hawks,Liberty Flames,False,58,51,2OT,REG,espn,401930118,2026-12-21T18:25Z,Hawk Classic - Championship

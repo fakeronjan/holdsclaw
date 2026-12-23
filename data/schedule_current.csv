@@ -1,10 +1,4 @@
 season,date,home,away,neutral,type,espn_id,start,note
-2027,2026-12-23,seton-hall,xavier,False,REG,401923025,2026-12-23T17:00Z,
-2027,2026-12-23,georgetown,providence,False,REG,401923023,2026-12-23T17:00Z,
-2027,2026-12-23,high-point,norfolk-state,False,REG,401919653,2026-12-23T17:00Z,
-2027,2026-12-23,villanova,connecticut,False,REG,401923024,2026-12-23T18:00Z,
-2027,2026-12-23,southern-methodist,incarnate-word,False,REG,401915971,2026-12-23T18:00Z,
-2027,2026-12-23,loyola-il,colorado-state,False,REG,401911765,2026-12-23T18:00Z,
 2027,2026-12-27,louisiana-state,alcorn-state,False,REG,401912976,2026-12-27T20:00Z,
 2027,2026-12-27,mississippi,mississippi-valley-state,False,REG,401923422,2026-12-27T20:00Z,
 2027,2026-12-28,west-georgia,NON-D1,False,REG,401918429,2026-12-28T17:00Z,

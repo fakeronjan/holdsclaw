@@ -80,12 +80,12 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,depaul,DePaul,big-east,Big East,DePaul Blue Demons,305,True,Big East Conference
 2027,marquette,Marquette,big-east,Big East,Marquette Golden Eagles,269,True,Big East Conference
 2027,providence,Providence,big-east,Big East,Providence Friars,2507,True,Big East Conference
+2027,seton-hall,Seton Hall,big-east,Big East,Seton Hall Pirates,2550,True,Big East Conference
 2027,creighton,Creighton,big-east,Big East,Creighton Bluejays,156,True,Big East Conference
 2027,georgetown,Georgetown,big-east,Big East,Georgetown Hoyas,46,True,Big East Conference
-2027,seton-hall,Seton Hall,big-east,Big East,Seton Hall Pirates,2550,True,Big East Conference
 2027,xavier,Xavier,big-east,Big East,Xavier Musketeers,2752,True,Big East Conference
-2027,connecticut,UConn,big-east,Big East,UConn Huskies,41,True,Big East Conference
 2027,villanova,Villanova,big-east,Big East,Villanova Wildcats,222,True,Big East Conference
+2027,connecticut,UConn,big-east,Big East,UConn Huskies,41,True,Big East Conference
 2027,butler,Butler,big-east,Big East,Butler Bulldogs,2086,True,Big East Conference
 2027,st-johns-ny,St. John's,big-east,Big East,St. John's Red Storm,2599,True,Big East Conference
 2027,dixie-state,Utah Tech,big-sky,Big Sky,Utah Tech Trailblazers,3101,True,Big Sky Conference
@@ -100,8 +100,8 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,idaho,Idaho,big-sky,Big Sky,Idaho Vandals,70,True,Big Sky Conference
 2027,idaho-state,Idaho State,big-sky,Big Sky,Idaho State Bengals,304,True,Big Sky Conference
 2027,south-carolina-upstate,South Carolina Upstate,big-south,Big South,South Carolina Upstate Spartans,2908,True,Big South Conference
-2027,high-point,High Point,big-south,Big South,High Point Panthers,2272,True,Big South Conference
 2027,radford,Radford,big-south,Big South,Radford Highlanders,2515,True,Big South Conference
+2027,high-point,High Point,big-south,Big South,High Point Panthers,2272,True,Big South Conference
 2027,longwood,Longwood,big-south,Big South,Longwood Lancers,2344,True,Big South Conference
 2027,winthrop,Winthrop,big-south,Big South,Winthrop Eagles,2737,True,Big South Conference
 2027,north-carolina-asheville,UNC Asheville,big-south,Big South,UNC Asheville Bulldogs,2427,True,Big South Conference
@@ -206,8 +206,8 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,eastern-michigan,Eastern Michigan,mac,MAC,Eastern Michigan Eagles,2199,True,Mid-American Conference
 2027,central-michigan,Central Michigan,mac,MAC,Central Michigan Chippewas,2117,True,Mid-American Conference
 2027,kent-state,Kent State,mac,MAC,Kent State Golden Flashes,2309,True,Mid-American Conference
-2027,south-carolina-state,South Carolina State,meac,MEAC,South Carolina State Lady Bulldogs,2569,True,Mid-Eastern Athletic Conference
 2027,norfolk-state,Norfolk State,meac,MEAC,Norfolk State Spartans,2450,True,Mid-Eastern Athletic Conference
+2027,south-carolina-state,South Carolina State,meac,MEAC,South Carolina State Lady Bulldogs,2569,True,Mid-Eastern Athletic Conference
 2027,howard,Howard,meac,MEAC,Howard Bison,47,True,Mid-Eastern Athletic Conference
 2027,north-carolina-central,North Carolina Central,meac,MEAC,North Carolina Central Eagles,2428,True,Mid-Eastern Athletic Conference
 2027,delaware-state,Delaware State,meac,MEAC,Delaware State Hornets,2169,True,Mid-Eastern Athletic Conference
@@ -255,8 +255,8 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,eastern-illinois,Eastern Illinois,ovc,OVC,Eastern Illinois Panthers,2197,True,Ohio Valley Conference
 2027,texas-state,Texas State,pac-12,Pac-12,Texas State Bobcats,326,True,Pac-12 Conference
 2027,fresno-state,Fresno State,pac-12,Pac-12,Fresno State Bulldogs,278,True,Pac-12 Conference
-2027,colorado-state,Colorado State,pac-12,Pac-12,Colorado State Rams,36,True,Pac-12 Conference
 2027,oregon-state,Oregon State,pac-12,Pac-12,Oregon State Beavers,204,True,Pac-12 Conference
+2027,colorado-state,Colorado State,pac-12,Pac-12,Colorado State Rams,36,True,Pac-12 Conference
 2027,san-diego-state,San Diego State,pac-12,Pac-12,San Diego State Aztecs,21,True,Pac-12 Conference
 2027,gonzaga,Gonzaga,pac-12,Pac-12,Gonzaga Bulldogs,2250,True,Pac-12 Conference
 2027,boise-state,Boise State,pac-12,Pac-12,Boise State Broncos,68,True,Pac-12 Conference

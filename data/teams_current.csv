@@ -272,15 +272,15 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,boston-university,Boston University,patriot,Patriot,Boston University Terriers,104,True,Patriot League
 2027,american,American University,patriot,Patriot,American University Eagles,44,True,Patriot League
 2027,lafayette,Lafayette,patriot,Patriot,Lafayette Leopards,322,True,Patriot League
+2027,louisiana-state,LSU,sec,SEC,LSU Tigers,99,True,Southeastern Conference
 2027,south-carolina,South Carolina,sec,SEC,South Carolina Gamecocks,2579,True,Southeastern Conference
 2027,texas,Texas,sec,SEC,Texas Longhorns,251,True,Southeastern Conference
-2027,louisiana-state,LSU,sec,SEC,LSU Tigers,99,True,Southeastern Conference
 2027,kentucky,Kentucky,sec,SEC,Kentucky Wildcats,96,True,Southeastern Conference
 2027,mississippi-state,Mississippi State,sec,SEC,Mississippi State Bulldogs,344,True,Southeastern Conference
 2027,arkansas,Arkansas,sec,SEC,Arkansas Razorbacks,8,True,Southeastern Conference
+2027,mississippi,Ole Miss,sec,SEC,Ole Miss Rebels,145,True,Southeastern Conference
 2027,oklahoma,Oklahoma,sec,SEC,Oklahoma Sooners,201,True,Southeastern Conference
 2027,vanderbilt,Vanderbilt,sec,SEC,Vanderbilt Commodores,238,True,Southeastern Conference
-2027,mississippi,Ole Miss,sec,SEC,Ole Miss Rebels,145,True,Southeastern Conference
 2027,alabama,Alabama,sec,SEC,Alabama Crimson Tide,333,True,Southeastern Conference
 2027,tennessee,Tennessee,sec,SEC,Tennessee Lady Volunteers,2633,True,Southeastern Conference
 2027,georgia,Georgia,sec,SEC,Georgia Lady Bulldogs,61,True,Southeastern Conference
@@ -312,15 +312,15 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,bethune-cookman,Bethune-Cookman,swac,SWAC,Bethune-Cookman Wildcats,2065,True,Southwest Athletic Conference
 2027,prairie-view,Prairie View A&M,swac,SWAC,Prairie View A&M Lady Panthers,2504,True,Southwest Athletic Conference
 2027,alabama-am,Alabama A&M,swac,SWAC,Alabama A&M Bulldogs,2010,True,Southwest Athletic Conference
-2027,alcorn-state,Alcorn State,swac,SWAC,Alcorn State Lady Braves,2016,True,Southwest Athletic Conference
 2027,arkansas-pine-bluff,Arkansas-Pine Bluff,swac,SWAC,Arkansas-Pine Bluff Golden Lions,2029,True,Southwest Athletic Conference
 2027,alabama-state,Alabama State,swac,SWAC,Alabama State Lady Hornets,2011,True,Southwest Athletic Conference
+2027,alcorn-state,Alcorn State,swac,SWAC,Alcorn State Lady Braves,2016,True,Southwest Athletic Conference
 2027,florida-am,Florida A&M,swac,SWAC,Florida A&M Rattlers,50,True,Southwest Athletic Conference
 2027,grambling,Grambling,swac,SWAC,Grambling Lady Tigers,2755,True,Southwest Athletic Conference
 2027,jackson-state,Jackson State,swac,SWAC,Jackson State Lady Tigers,2296,True,Southwest Athletic Conference
 2027,southern,Southern,swac,SWAC,Southern Jaguars,2582,True,Southwest Athletic Conference
-2027,mississippi-valley-state,Mississippi Valley State,swac,SWAC,Mississippi Valley State Devilettes,2400,True,Southwest Athletic Conference
 2027,texas-southern,Texas Southern,swac,SWAC,Texas Southern Tigers,2640,True,Southwest Athletic Conference
+2027,mississippi-valley-state,Mississippi Valley State,swac,SWAC,Mississippi Valley State Devilettes,2400,True,Southwest Athletic Conference
 2027,south-dakota-state,South Dakota State,summit,Summit,South Dakota State Jackrabbits,2571,True,Summit League
 2027,south-dakota,South Dakota,summit,Summit,South Dakota Coyotes,233,True,Summit League
 2027,st-thomas-mn,St. Thomas,summit,Summit,St. Thomas Tommies,2900,True,Summit League

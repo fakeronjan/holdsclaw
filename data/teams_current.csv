@@ -44,14 +44,14 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,miami-fl,Miami,acc,ACC,Miami Hurricanes,2390,True,Atlantic Coast Conference
 2027,clemson,Clemson,acc,ACC,Clemson Tigers,228,True,Atlantic Coast Conference
 2027,florida-state,Florida State,acc,ACC,Florida State Seminoles,52,True,Atlantic Coast Conference
+2027,pittsburgh,Pittsburgh,acc,ACC,Pittsburgh Panthers,221,True,Atlantic Coast Conference
 2027,southern-methodist,SMU,acc,ACC,SMU Mustangs,2567,True,Atlantic Coast Conference
 2027,duke,Duke,acc,ACC,Duke Blue Devils,150,True,Atlantic Coast Conference
 2027,boston-college,Boston College,acc,ACC,Boston College Eagles,103,True,Atlantic Coast Conference
 2027,california,California,acc,ACC,California Golden Bears,25,True,Atlantic Coast Conference
-2027,notre-dame,Notre Dame,acc,ACC,Notre Dame Fighting Irish,87,True,Atlantic Coast Conference
-2027,pittsburgh,Pittsburgh,acc,ACC,Pittsburgh Panthers,221,True,Atlantic Coast Conference
 2027,virginia-tech,Virginia Tech,acc,ACC,Virginia Tech Hokies,259,True,Atlantic Coast Conference
 2027,louisville,Louisville,acc,ACC,Louisville Cardinals,97,True,Atlantic Coast Conference
+2027,notre-dame,Notre Dame,acc,ACC,Notre Dame Fighting Irish,87,True,Atlantic Coast Conference
 2027,north-carolina,North Carolina,acc,ACC,North Carolina Tar Heels,153,True,Atlantic Coast Conference
 2027,jacksonville,Jacksonville,a-sun,A-Sun,Jacksonville Dolphins,294,True,Atlantic Sun Conference
 2027,florida-gulf-coast,Florida Gulf Coast,a-sun,A-Sun,Florida Gulf Coast Eagles,526,True,Atlantic Sun Conference
@@ -138,9 +138,9 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,california-santa-barbara,UC Santa Barbara,big-west,Big West,UC Santa Barbara Gauchos,2540,True,Big West Conference
 2027,cal-state-fullerton,Cal State Fullerton,big-west,Big West,Cal State Fullerton Titans,2239,True,Big West Conference
 2027,cal-state-northridge,Cal State Northridge,big-west,Big West,Cal State Northridge Matadors,2463,True,Big West Conference
-2027,north-carolina-wilmington,UNC Wilmington,caa,CAA,UNC Wilmington Seahawks,350,True,Coastal Athletic Association
 2027,monmouth,Monmouth,caa,CAA,Monmouth Hawks,2405,True,Coastal Athletic Association
 2027,stony-brook,Stony Brook,caa,CAA,Stony Brook Seawolves,2619,True,Coastal Athletic Association
+2027,north-carolina-wilmington,UNC Wilmington,caa,CAA,UNC Wilmington Seahawks,350,True,Coastal Athletic Association
 2027,william-mary,William & Mary,caa,CAA,William & Mary Tribe,2729,True,Coastal Athletic Association
 2027,drexel,Drexel,caa,CAA,Drexel Dragons,2182,True,Coastal Athletic Association
 2027,hofstra,Hofstra,caa,CAA,Hofstra Pride,2275,True,Coastal Athletic Association
@@ -170,8 +170,8 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,ipfw,Purdue Fort Wayne,horizon,Horizon,Purdue Fort Wayne Mastodons,2870,True,Horizon League
 2027,wright-state,Wright State,horizon,Horizon,Wright State Raiders,2750,True,Horizon League
 2027,green-bay,Green Bay,horizon,Horizon,Green Bay Phoenix,2739,True,Horizon League
-2027,detroit-mercy,Detroit Mercy,horizon,Horizon,Detroit Mercy Titans,2174,True,Horizon League
 2027,cleveland-state,Cleveland State,horizon,Horizon,Cleveland State Vikings,325,True,Horizon League
+2027,detroit-mercy,Detroit Mercy,horizon,Horizon,Detroit Mercy Titans,2174,True,Horizon League
 2027,oakland,Oakland,horizon,Horizon,Oakland Golden Grizzlies,2473,True,Horizon League
 2027,columbia,Columbia,ivy,Ivy,Columbia Lions,171,True,Ivy League
 2027,pennsylvania,Pennsylvania,ivy,Ivy,Pennsylvania Quakers,219,True,Ivy League
@@ -273,19 +273,19 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,american,American University,patriot,Patriot,American University Eagles,44,True,Patriot League
 2027,lafayette,Lafayette,patriot,Patriot,Lafayette Leopards,322,True,Patriot League
 2027,south-carolina,South Carolina,sec,SEC,South Carolina Gamecocks,2579,True,Southeastern Conference
-2027,louisiana-state,LSU,sec,SEC,LSU Tigers,99,True,Southeastern Conference
 2027,texas,Texas,sec,SEC,Texas Longhorns,251,True,Southeastern Conference
+2027,louisiana-state,LSU,sec,SEC,LSU Tigers,99,True,Southeastern Conference
 2027,kentucky,Kentucky,sec,SEC,Kentucky Wildcats,96,True,Southeastern Conference
 2027,mississippi-state,Mississippi State,sec,SEC,Mississippi State Bulldogs,344,True,Southeastern Conference
 2027,arkansas,Arkansas,sec,SEC,Arkansas Razorbacks,8,True,Southeastern Conference
+2027,vanderbilt,Vanderbilt,sec,SEC,Vanderbilt Commodores,238,True,Southeastern Conference
 2027,mississippi,Ole Miss,sec,SEC,Ole Miss Rebels,145,True,Southeastern Conference
 2027,oklahoma,Oklahoma,sec,SEC,Oklahoma Sooners,201,True,Southeastern Conference
-2027,vanderbilt,Vanderbilt,sec,SEC,Vanderbilt Commodores,238,True,Southeastern Conference
 2027,alabama,Alabama,sec,SEC,Alabama Crimson Tide,333,True,Southeastern Conference
 2027,tennessee,Tennessee,sec,SEC,Tennessee Lady Volunteers,2633,True,Southeastern Conference
 2027,georgia,Georgia,sec,SEC,Georgia Lady Bulldogs,61,True,Southeastern Conference
-2027,missouri,Missouri,sec,SEC,Missouri Tigers,142,True,Southeastern Conference
 2027,auburn,Auburn,sec,SEC,Auburn Tigers,2,True,Southeastern Conference
+2027,missouri,Missouri,sec,SEC,Missouri Tigers,142,True,Southeastern Conference
 2027,florida,Florida,sec,SEC,Florida Gators,57,True,Southeastern Conference
 2027,texas-am,Texas A&M,sec,SEC,Texas A&M Aggies,245,True,Southeastern Conference
 2027,western-carolina,Western Carolina,southern,Southern,Western Carolina Catamounts,2717,True,Southern Conference

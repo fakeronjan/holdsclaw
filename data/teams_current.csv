@@ -108,24 +108,24 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,presbyterian,Presbyterian,big-south,Big South,Presbyterian Blue Hose,2506,True,Big South Conference
 2027,charleston-southern,Charleston Southern,big-south,Big South,Charleston Southern Buccaneers,2127,True,Big South Conference
 2027,gardner-webb,Gardner-Webb,big-south,Big South,Gardner-Webb Runnin' Bulldogs,2241,True,Big South Conference
+2027,wisconsin,Wisconsin,big-ten,Big Ten,Wisconsin Badgers,275,True,Big Ten Conference
 2027,washington,Washington,big-ten,Big Ten,Washington Huskies,264,True,Big Ten Conference
 2027,nebraska,Nebraska,big-ten,Big Ten,Nebraska Cornhuskers,158,True,Big Ten Conference
 2027,rutgers,Rutgers,big-ten,Big Ten,Rutgers Scarlet Knights,164,True,Big Ten Conference
 2027,indiana,Indiana,big-ten,Big Ten,Indiana Hoosiers,84,True,Big Ten Conference
 2027,maryland,Maryland,big-ten,Big Ten,Maryland Terrapins,120,True,Big Ten Conference
-2027,wisconsin,Wisconsin,big-ten,Big Ten,Wisconsin Badgers,275,True,Big Ten Conference
 2027,oregon,Oregon,big-ten,Big Ten,Oregon Ducks,2483,True,Big Ten Conference
 2027,purdue,Purdue,big-ten,Big Ten,Purdue Boilermakers,2509,True,Big Ten Conference
 2027,penn-state,Penn State,big-ten,Big Ten,Penn State Lady Lions,213,True,Big Ten Conference
-2027,minnesota,Minnesota,big-ten,Big Ten,Minnesota Golden Gophers,135,True,Big Ten Conference
 2027,illinois,Illinois,big-ten,Big Ten,Illinois Fighting Illini,356,True,Big Ten Conference
+2027,minnesota,Minnesota,big-ten,Big Ten,Minnesota Golden Gophers,135,True,Big Ten Conference
 2027,michigan,Michigan,big-ten,Big Ten,Michigan Wolverines,130,True,Big Ten Conference
-2027,southern-california,USC,big-ten,Big Ten,USC Trojans,30,True,Big Ten Conference
-2027,iowa,Iowa,big-ten,Big Ten,Iowa Hawkeyes,2294,True,Big Ten Conference
 2027,michigan-state,Michigan State,big-ten,Big Ten,Michigan State Spartans,127,True,Big Ten Conference
 2027,ohio-state,Ohio State,big-ten,Big Ten,Ohio State Buckeyes,194,True,Big Ten Conference
 2027,ucla,UCLA,big-ten,Big Ten,UCLA Bruins,26,True,Big Ten Conference
 2027,northwestern,Northwestern,big-ten,Big Ten,Northwestern Wildcats,77,True,Big Ten Conference
+2027,southern-california,USC,big-ten,Big Ten,USC Trojans,30,True,Big Ten Conference
+2027,iowa,Iowa,big-ten,Big Ten,Iowa Hawkeyes,2294,True,Big Ten Conference
 2027,cal-poly,Cal Poly,big-west,Big West,Cal Poly Mustangs,13,True,Big West Conference
 2027,california-riverside,UC Riverside,big-west,Big West,UC Riverside Highlanders,27,True,Big West Conference
 2027,cal-state-bakersfield,Cal State Bakersfield,big-west,Big West,Cal State Bakersfield Roadrunners,2934,True,Big West Conference
@@ -146,8 +146,8 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,hofstra,Hofstra,caa,CAA,Hofstra Pride,2275,True,Coastal Athletic Association
 2027,elon,Elon,caa,CAA,Elon Phoenix,2210,True,Coastal Athletic Association
 2027,towson,Towson,caa,CAA,Towson Tigers,119,True,Coastal Athletic Association
-2027,college-of-charleston,Charleston,caa,CAA,Charleston Cougars,232,True,Coastal Athletic Association
 2027,north-carolina-at,North Carolina A&T,caa,CAA,North Carolina A&T Aggies,2448,True,Coastal Athletic Association
+2027,college-of-charleston,Charleston,caa,CAA,Charleston Cougars,232,True,Coastal Athletic Association
 2027,northeastern,Northeastern,caa,CAA,Northeastern Huskies,111,True,Coastal Athletic Association
 2027,hampton,Hampton,caa,CAA,Hampton Lady Pirates,2261,True,Coastal Athletic Association
 2027,campbell,Campbell,caa,CAA,Campbell Fighting Camels,2097,True,Coastal Athletic Association
@@ -181,15 +181,15 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,brown,Brown,ivy,Ivy,Brown Bears,225,True,Ivy League
 2027,dartmouth,Dartmouth,ivy,Ivy,Dartmouth Big Green,159,True,Ivy League
 2027,cornell,Cornell,ivy,Ivy,Cornell Big Red,172,True,Ivy League
-2027,marist,Marist,maac,MAAC,Marist Red Foxes,2368,True,Metro Atlantic Athletic Conference
 2027,niagara,Niagara,maac,MAAC,Niagara Purple Eagles,315,True,Metro Atlantic Athletic Conference
 2027,merrimack,Merrimack,maac,MAAC,Merrimack Warriors,2771,True,Metro Atlantic Athletic Conference
 2027,manhattan,Manhattan,maac,MAAC,Manhattan Jaspers,2363,True,Metro Atlantic Athletic Conference
+2027,marist,Marist,maac,MAAC,Marist Red Foxes,2368,True,Metro Atlantic Athletic Conference
+2027,mount-st-marys,Mount St. Mary's,maac,MAAC,Mount St. Mary's Mountaineers,116,True,Metro Atlantic Athletic Conference
 2027,saint-peters,Saint Peter's,maac,MAAC,Saint Peter's Peacocks,2612,True,Metro Atlantic Athletic Conference
 2027,siena,Siena,maac,MAAC,Siena Saints,2561,True,Metro Atlantic Athletic Conference
 2027,canisius,Canisius,maac,MAAC,Canisius Golden Griffins,2099,True,Metro Atlantic Athletic Conference
 2027,quinnipiac,Quinnipiac,maac,MAAC,Quinnipiac Bobcats,2514,True,Metro Atlantic Athletic Conference
-2027,mount-st-marys,Mount St. Mary's,maac,MAAC,Mount St. Mary's Mountaineers,116,True,Metro Atlantic Athletic Conference
 2027,fairfield,Fairfield,maac,MAAC,Fairfield Stags,2217,True,Metro Atlantic Athletic Conference
 2027,iona,Iona,maac,MAAC,Iona Gaels,314,True,Metro Atlantic Athletic Conference
 2027,rider,Rider,maac,MAAC,Rider Broncs,2520,True,Metro Atlantic Athletic Conference
@@ -209,15 +209,15 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,south-carolina-state,South Carolina State,meac,MEAC,South Carolina State Lady Bulldogs,2569,True,Mid-Eastern Athletic Conference
 2027,norfolk-state,Norfolk State,meac,MEAC,Norfolk State Spartans,2450,True,Mid-Eastern Athletic Conference
 2027,howard,Howard,meac,MEAC,Howard Bison,47,True,Mid-Eastern Athletic Conference
-2027,north-carolina-central,North Carolina Central,meac,MEAC,North Carolina Central Eagles,2428,True,Mid-Eastern Athletic Conference
 2027,delaware-state,Delaware State,meac,MEAC,Delaware State Hornets,2169,True,Mid-Eastern Athletic Conference
+2027,north-carolina-central,North Carolina Central,meac,MEAC,North Carolina Central Eagles,2428,True,Mid-Eastern Athletic Conference
 2027,maryland-eastern-shore,Maryland Eastern Shore,meac,MEAC,Maryland Eastern Shore Hawks,2379,True,Mid-Eastern Athletic Conference
 2027,coppin-state,Coppin State,meac,MEAC,Coppin State Eagles,2154,True,Mid-Eastern Athletic Conference
 2027,morgan-state,Morgan State,meac,MEAC,Morgan State Lady Bears,2415,True,Mid-Eastern Athletic Conference
 2027,indiana-state,Indiana State,mvc,MVC,Indiana State Sycamores,282,True,Missouri Valley Conference
-2027,valparaiso,Valparaiso,mvc,MVC,Valparaiso Beacons,2674,True,Missouri Valley Conference
 2027,evansville,Evansville,mvc,MVC,Evansville Purple Aces,339,True,Missouri Valley Conference
 2027,belmont,Belmont,mvc,MVC,Belmont Bruins,2057,True,Missouri Valley Conference
+2027,valparaiso,Valparaiso,mvc,MVC,Valparaiso Beacons,2674,True,Missouri Valley Conference
 2027,southern-illinois,Southern Illinois,mvc,MVC,Southern Illinois Salukis,79,True,Missouri Valley Conference
 2027,bradley,Bradley,mvc,MVC,Bradley Braves,71,True,Missouri Valley Conference
 2027,drake,Drake,mvc,MVC,Drake Bulldogs,2181,True,Missouri Valley Conference
@@ -312,8 +312,8 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,bethune-cookman,Bethune-Cookman,swac,SWAC,Bethune-Cookman Wildcats,2065,True,Southwest Athletic Conference
 2027,prairie-view,Prairie View A&M,swac,SWAC,Prairie View A&M Lady Panthers,2504,True,Southwest Athletic Conference
 2027,alabama-am,Alabama A&M,swac,SWAC,Alabama A&M Bulldogs,2010,True,Southwest Athletic Conference
-2027,arkansas-pine-bluff,Arkansas-Pine Bluff,swac,SWAC,Arkansas-Pine Bluff Golden Lions,2029,True,Southwest Athletic Conference
 2027,alabama-state,Alabama State,swac,SWAC,Alabama State Lady Hornets,2011,True,Southwest Athletic Conference
+2027,arkansas-pine-bluff,Arkansas-Pine Bluff,swac,SWAC,Arkansas-Pine Bluff Golden Lions,2029,True,Southwest Athletic Conference
 2027,alcorn-state,Alcorn State,swac,SWAC,Alcorn State Lady Braves,2016,True,Southwest Athletic Conference
 2027,florida-am,Florida A&M,swac,SWAC,Florida A&M Rattlers,50,True,Southwest Athletic Conference
 2027,grambling,Grambling,swac,SWAC,Grambling Lady Tigers,2755,True,Southwest Athletic Conference
@@ -348,8 +348,8 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,west-georgia,West Georgia,uac,UAC,West Georgia Wolves,2698,True,United Athletic Conference
 2027,tarleton-state,Tarleton State,uac,UAC,Tarleton State Texans,2627,True,United Athletic Conference
 2027,north-alabama,North Alabama,uac,UAC,North Alabama Lions,2453,True,United Athletic Conference
-2027,austin-peay,Austin Peay,uac,UAC,Austin Peay Governors,2046,True,United Athletic Conference
 2027,central-arkansas,Central Arkansas,uac,UAC,Central Arkansas Sugar Bears,2110,True,United Athletic Conference
+2027,austin-peay,Austin Peay,uac,UAC,Austin Peay Governors,2046,True,United Athletic Conference
 2027,texas-arlington,UT Arlington,uac,UAC,UT Arlington Mavericks,250,True,United Athletic Conference
 2027,arkansas-little-rock,Little Rock,uac,UAC,Little Rock Trojans,2031,True,United Athletic Conference
 2027,san-francisco,San Francisco,wcc,WCC,San Francisco Dons,2539,True,West Coast Conference

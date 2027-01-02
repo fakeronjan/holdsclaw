@@ -139,13 +139,13 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,california-san-diego,UC San Diego,big-west,Big West,UC San Diego Tritons,28,True,Big West Conference
 2027,california-santa-barbara,UC Santa Barbara,big-west,Big West,UC Santa Barbara Gauchos,2540,True,Big West Conference
 2027,stony-brook,Stony Brook,caa,CAA,Stony Brook Seawolves,2619,True,Coastal Athletic Association
+2027,north-carolina-wilmington,UNC Wilmington,caa,CAA,UNC Wilmington Seahawks,350,True,Coastal Athletic Association
 2027,elon,Elon,caa,CAA,Elon Phoenix,2210,True,Coastal Athletic Association
 2027,northeastern,Northeastern,caa,CAA,Northeastern Huskies,111,True,Coastal Athletic Association
 2027,hampton,Hampton,caa,CAA,Hampton Lady Pirates,2261,True,Coastal Athletic Association
 2027,campbell,Campbell,caa,CAA,Campbell Fighting Camels,2097,True,Coastal Athletic Association
-2027,monmouth,Monmouth,caa,CAA,Monmouth Hawks,2405,True,Coastal Athletic Association
-2027,north-carolina-wilmington,UNC Wilmington,caa,CAA,UNC Wilmington Seahawks,350,True,Coastal Athletic Association
 2027,college-of-charleston,Charleston,caa,CAA,Charleston Cougars,232,True,Coastal Athletic Association
+2027,monmouth,Monmouth,caa,CAA,Monmouth Hawks,2405,True,Coastal Athletic Association
 2027,william-mary,William & Mary,caa,CAA,William & Mary Tribe,2729,True,Coastal Athletic Association
 2027,drexel,Drexel,caa,CAA,Drexel Dragons,2182,True,Coastal Athletic Association
 2027,hofstra,Hofstra,caa,CAA,Hofstra Pride,2275,True,Coastal Athletic Association
@@ -182,12 +182,12 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,brown,Brown,ivy,Ivy,Brown Bears,225,True,Ivy League
 2027,cornell,Cornell,ivy,Ivy,Cornell Big Red,172,True,Ivy League
 2027,merrimack,Merrimack,maac,MAAC,Merrimack Warriors,2771,True,Metro Atlantic Athletic Conference
+2027,saint-peters,Saint Peter's,maac,MAAC,Saint Peter's Peacocks,2612,True,Metro Atlantic Athletic Conference
 2027,niagara,Niagara,maac,MAAC,Niagara Purple Eagles,315,True,Metro Atlantic Athletic Conference
 2027,siena,Siena,maac,MAAC,Siena Saints,2561,True,Metro Atlantic Athletic Conference
 2027,marist,Marist,maac,MAAC,Marist Red Foxes,2368,True,Metro Atlantic Athletic Conference
-2027,saint-peters,Saint Peter's,maac,MAAC,Saint Peter's Peacocks,2612,True,Metro Atlantic Athletic Conference
-2027,quinnipiac,Quinnipiac,maac,MAAC,Quinnipiac Bobcats,2514,True,Metro Atlantic Athletic Conference
 2027,mount-st-marys,Mount St. Mary's,maac,MAAC,Mount St. Mary's Mountaineers,116,True,Metro Atlantic Athletic Conference
+2027,quinnipiac,Quinnipiac,maac,MAAC,Quinnipiac Bobcats,2514,True,Metro Atlantic Athletic Conference
 2027,canisius,Canisius,maac,MAAC,Canisius Golden Griffins,2099,True,Metro Atlantic Athletic Conference
 2027,manhattan,Manhattan,maac,MAAC,Manhattan Jaspers,2363,True,Metro Atlantic Athletic Conference
 2027,rider,Rider,maac,MAAC,Rider Broncs,2520,True,Metro Atlantic Athletic Conference
@@ -215,12 +215,12 @@ season,slug,school,conf,conf_abbr,display_name,espn_id,d1,conf_name
 2027,coppin-state,Coppin State,meac,MEAC,Coppin State Eagles,2154,True,Mid-Eastern Athletic Conference
 2027,morgan-state,Morgan State,meac,MEAC,Morgan State Lady Bears,2415,True,Mid-Eastern Athletic Conference
 2027,evansville,Evansville,mvc,MVC,Evansville Purple Aces,339,True,Missouri Valley Conference
+2027,bradley,Bradley,mvc,MVC,Bradley Braves,71,True,Missouri Valley Conference
 2027,indiana-state,Indiana State,mvc,MVC,Indiana State Sycamores,282,True,Missouri Valley Conference
 2027,illinois-state,Illinois State,mvc,MVC,Illinois State Redbirds,2287,True,Missouri Valley Conference
-2027,bradley,Bradley,mvc,MVC,Bradley Braves,71,True,Missouri Valley Conference
 2027,belmont,Belmont,mvc,MVC,Belmont Bruins,2057,True,Missouri Valley Conference
-2027,valparaiso,Valparaiso,mvc,MVC,Valparaiso Beacons,2674,True,Missouri Valley Conference
 2027,southern-illinois,Southern Illinois,mvc,MVC,Southern Illinois Salukis,79,True,Missouri Valley Conference
+2027,valparaiso,Valparaiso,mvc,MVC,Valparaiso Beacons,2674,True,Missouri Valley Conference
 2027,drake,Drake,mvc,MVC,Drake Bulldogs,2181,True,Missouri Valley Conference
 2027,northern-iowa,Northern Iowa,mvc,MVC,Northern Iowa Panthers,2460,True,Missouri Valley Conference
 2027,illinois-chicago,UIC,mvc,MVC,UIC Flames,82,True,Missouri Valley Conference
